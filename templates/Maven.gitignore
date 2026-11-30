@@ -1,0 +1,28 @@
+# Maven
+# website: https://maven.apache.org
+# docs: https://maven.apache.org/guides/
+# description: Apache Maven build and project management tool ignoring target outputs, release POM backups, wrapper binaries, and m2e metadata.
+
+# Build output directory
+target/
+
+# Release plugin and POM backups
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+
+# Shade, flatten, and buildnumber plugin outputs
+dependency-reduced-pom.xml
+buildNumber.properties
+.flattened-pom.xml
+
+# Maven Wrapper and timing properties
+.mvn/timing.properties
+# https://maven.apache.org/tools/wrapper/#Usage_with_or_without_Binary_JAR
+.mvn/wrapper/maven-wrapper.jar
+
+# Eclipse m2e generated files
+.project
+.classpath
