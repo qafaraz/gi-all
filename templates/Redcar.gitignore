@@ -1,0 +1,8 @@
+# Redcar
+# website: https://github.com/danlucraft/redcar
+# docs: https://github.com/danlucraft/redcar/wiki
+# description: Cross-platform Ruby text editor (discontinued) local project configuration, session state, lock files, search indexes, and declaration tags.
+
+# Project configuration, session state, lock files, and search indexes
+.redcar/
+._redcar/
