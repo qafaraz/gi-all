@@ -1,0 +1,8 @@
+# Dart Editor
+# website: https://dart.dev
+# docs: https://dart.dev/tools
+# description: Legacy Dart Editor (discontinued Eclipse-based IDE) project metadata and build logs.
+
+# Eclipse-based project metadata and build logs
+.project
+.buildlog
