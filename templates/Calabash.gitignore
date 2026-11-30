@@ -1,0 +1,18 @@
+# Calabash
+# website: https://github.com/calabash/calabash-android
+# docs: https://github.com/calabash/calabash-android/tree/master/documentation
+# description: Ignore rules for Calabash automated mobile acceptance testing framework (Android and iOS)
+
+# Calabash / Cucumber
+.calabash_settings
+rerun/
+reports/
+features/reports/
+screenshots/
+screenshot*.png
+test-servers/
+test_servers/
+
+# Bundler
+.bundle
+vendor
