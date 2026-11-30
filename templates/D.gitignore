@@ -1,0 +1,40 @@
+# D
+# website: https://dlang.org
+# docs: https://dlang.org/spec/spec.html
+# description: D programming language compiler outputs, DUB package manager caches, and debug symbols.
+
+# Compiled Object files
+*.o
+*.obj
+
+# Compiled Dynamic libraries
+*.so
+*.dylib
+*.dll
+
+# Compiled Static libraries
+*.a
+*.lib
+
+# Executables
+*.exe
+
+# Debug symbols and linker artifacts
+*.pdb
+*.ilk
+*.map
+*.exp
+
+# Compiler dependencies
+*.dep
+
+# DUB
+.dub
+.dub/
+dub.selections.json
+docs.json
+__dummy.html
+docs/
+
+# Code coverage
+*.lst
