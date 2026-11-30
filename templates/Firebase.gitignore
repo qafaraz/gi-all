@@ -1,0 +1,27 @@
+# Firebase
+# website: https://firebase.google.com
+# docs: https://firebase.google.com/docs
+# description: Google Firebase CLI cache, emulator runtime data, debug logs, and local configurations.
+
+# Firebase CLI cache and framework-aware hosting
+.firebase/
+hosting/.cache
+
+# Firebase CLI and emulator debug logs
+firebase-debug.log*
+firebase-debug.*.log*
+firestore-debug.log*
+ui-debug.log*
+
+# Firebase Local Emulator Suite
+firebase-*.zip
+emulator-ui/
+
+# Firebase Cloud Functions local runtime configuration
+.runtimeconfig.json
+
+# Firebase Data Connect local workspace
+.dataconnect/
+
+# Firebase project alias mapping
+.firebaserc
