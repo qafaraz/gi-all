@@ -1,5 +1,7 @@
-# 1C-Bitrix, a PHP-based CMS
+# 1C-Bitrix
 # website: https://www.1c-bitrix.ru
+# docs: https://docs.1c-bitrix.ru
+# description: PHP-based CMS and web framework ignoring core system files, database and environment settings, and uploaded media.
 
 # Exclude all core files
 /bitrix/*
