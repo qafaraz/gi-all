@@ -1,0 +1,37 @@
+# Modelica
+# website: https://modelica.org
+# docs: https://doc.modelica.org
+# description: Object-oriented modeling language for cyber-physical systems ignoring flattened/encrypted models, compiled artifacts, simulation results, and Dymola/OpenModelica outputs.
+
+# Modelica backup, flattened, and encrypted files
+*.bak-mo
+*.mof
+*.moe
+*.mol
+
+# Compiled build artifacts
+*.exe
+*.exp
+*.o
+
+# Simulation results and FMI exports
+*.mat
+*.fmu
+
+# OpenModelica simulation runtime files
+*_init.xml
+*_info.json
+
+# Dymola simulation logs, executables, and status flags
+buildlog.txt
+dsfinal.txt
+dsin.txt
+dslog.txt
+dsmodel*
+dsres.txt
+dymosim*
+request
+stat
+status
+stop
+success
