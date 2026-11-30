@@ -1,0 +1,24 @@
+# Luau
+# website: https://luau.org
+# docs: https://luau.org/getting-started/
+# description: Luau gradually typed embeddable scripting language profiling outputs, coverage reports, and package caches.
+
+# Code coverage and tracing
+coverage.out
+trace.json
+
+# Profiling
+profile.out
+profile.svg
+
+# Wally and package manager dependencies
+Packages/
+_Index/
+ServerPackages/
+DevPackages/
+
+# Roblox and Rojo build outputs
+*.rbxl
+*.rbxlx
+*.rbxm
+*.rbxmx
