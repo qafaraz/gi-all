@@ -1,0 +1,20 @@
+# Rust
+# website: https://rust-lang.org
+# docs: https://doc.rust-lang.org
+# description: Rust programming language and Cargo build artifacts, rustfmt backups, MSVC debug symbols, mutation test reports, and compiler ICE logs.
+
+# Cargo build outputs and executables (symlinks allowed)
+debug
+target
+
+# rustfmt backup files
+**/*.rs.bk
+
+# MSVC Windows debug symbols
+*.pdb
+
+# cargo-mutants mutation testing data
+**/mutants.out*/
+
+# Rust compiler internal error (ICE) stack traces
+rustc-ice-*.txt
