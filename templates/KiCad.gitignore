@@ -1,0 +1,33 @@
+# KiCad
+# website: https://www.kicad.org
+# docs: https://docs.kicad.org
+# description: KiCad EDA schematic capture and PCB layout temporary backups, lock files, caches, local settings, and exported intermediates.
+
+# Temporary and backup files
+*.000
+*.bak
+*.bck
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*-bak
+*-backups/
+_autosave-*
+\#auto_saved_files#
+*.tmp
+*-save.pro
+*-save.kicad_pcb
+
+# Caches and lock files
+fp-info-cache
+~*.lck
+
+# Netlist and autorouter intermediates
+*.net
+*.dsn
+*.ses
+
+# Local git-based history (KiCad 9.0+)
+.history/
+
+# Local project settings
+*.kicad_prl
