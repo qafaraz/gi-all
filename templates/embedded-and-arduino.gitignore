@@ -1,7 +1,0 @@
-*.elf
-*.hex
-*.bin
-*.map
-*.lst
-build/
-.arduino15/

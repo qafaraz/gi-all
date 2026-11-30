@@ -1,5 +1,0 @@
-.vercel/
-.netlify/
-.railway/
-*.env.local
-.env.preview
