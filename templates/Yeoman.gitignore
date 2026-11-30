@@ -1,0 +1,15 @@
+# Yeoman
+# website: https://yeoman.io
+# docs: https://yeoman.io/learning/
+# description: Yeoman web scaffolding tool build outputs, temporary files, legacy Bower dependencies, and logs.
+
+# Dependencies
+bower_components/
+
+# Build and temporary output
+build/
+dist/
+.tmp/
+
+# Logs
+*.log
