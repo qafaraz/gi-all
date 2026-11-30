@@ -1,0 +1,37 @@
+# Yii
+# website: https://www.yiiframework.com
+# docs: https://www.yiiframework.com/doc/guide/2.0/en
+# description: Yii high-performance PHP framework published web assets, runtime caches, dependencies, and testing artifacts.
+
+# Dependencies
+/vendor/
+composer.phar
+
+# Asset manager published client assets (Yii 1, 2, and 3)
+assets/*
+!assets/.gitignore
+web/assets/*
+!web/assets/.gitignore
+*/web/assets/*
+!*/web/assets/.gitignore
+
+# Runtime cache, logs, and temporary state
+runtime/*
+!runtime/.gitignore
+*/runtime/*
+!*/runtime/.gitignore
+
+# Testing and codeception artifacts
+tests/_output/*
+tests/_support/_generated/
+.phpunit.result.cache
+
+# Local executables and test runners
+/yii_test
+/yii_test.bat
+
+# Legacy Yii 1 compatibility
+protected/runtime/*
+!protected/runtime/.gitignore
+protected/data/*.db
+themes/classic/views/
