@@ -1,0 +1,22 @@
+# NestJS
+# website: https://nestjs.com
+# docs: https://docs.nestjs.com
+# description: NestJS progressive Node.js framework build outputs, compiler caches, and temporary files.
+
+# Compiled output and build artifacts
+dist/
+build/
+out-tsc/
+*.tsbuildinfo
+
+# Compiler and tool caches
+.swc/
+.cache/
+
+# Test coverage
+coverage/
+
+# Temporary directories
+tmp/
+.tmp/
+.temp/
