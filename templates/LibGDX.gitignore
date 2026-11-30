@@ -1,0 +1,42 @@
+# LibGDX
+# website: https://libgdx.com/
+# docs: https://libgdx.com/wiki/
+# description: Cross-platform Java game development framework ignoring LibGDX module outputs, Android native library dirs, iOS RoboVM/Xcode artifacts, HTML deployment outputs, and generated asset lists.
+
+# LibGDX subproject build directories
+/android/build/
+/core/build/
+/lwjgl2/build/
+/lwjgl3/build/
+/html/build/
+/teavm/build/
+/ios/build/
+/ios-moe/build/
+/headless/build/
+/server/build/
+/shared/build/
+
+# Android module native libraries and generated outputs
+/android/libs/armeabi-v7a/
+/android/libs/arm64-v8a/
+/android/libs/x86/
+/android/libs/x86_64/
+/android/gen/
+/android/out/
+
+# iOS and RoboVM build artifacts
+/ios/robovm-build/
+/ios/xcode/*.xcodeproj/*
+!/ios/xcode/*.xcodeproj/xcshareddata
+!/ios/xcode/*.xcodeproj/project.pbxproj
+/ios/xcode/native/
+/ios/IOSLauncher.app
+
+# HTML module deployment directory
+/html/war/
+
+# Generated asset manifest (auto-created by generateAssetList)
+/assets/assets.txt
+
+# GraalVM Native Image resource config (uncomment if unused as custom config)
+# **/resource-config.json
