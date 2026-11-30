@@ -1,0 +1,18 @@
+# Cloudflare
+# website: https://www.cloudflare.com
+# docs: https://developers.cloudflare.com/workers/
+# description: Cloudflare Workers and Pages local Wrangler runtime state, caches, D1/KV/R2 local storage, and development secret files.
+
+# Wrangler local state, cache, and local D1/KV/R2 storage
+.wrangler/
+
+# Local development secrets and environment variables
+# https://developers.cloudflare.com/workers/configuration/secrets/
+.dev.vars
+.dev.vars*
+!.dev.vars.example
+
+# Generated binding types and Pages build outputs (uncomment if generated locally)
+# worker-configuration.d.ts
+# _worker.js
+# _routes.json
