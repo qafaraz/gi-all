@@ -1,0 +1,71 @@
+# Symfony
+# website: https://symfony.com
+# docs: https://symfony.com/doc
+# description: PHP web framework ignoring Composer dependencies, runtime cache/logs/sessions, compiled environment files, production decryption keys, and bundle/asset outputs.
+
+# Cache and logs (Symfony 2)
+/app/cache/*
+/app/logs/*
+!app/cache/.gitkeep
+!app/logs/.gitkeep
+
+# Email spool folder
+/app/spool/*
+
+# Cache, session files, and logs (Symfony 3+)
+/var/cache/*
+/var/logs/*
+/var/sessions/*
+!var/cache/.gitkeep
+!var/logs/.gitkeep
+!var/sessions/.gitkeep
+
+# Logs and shared runtime data (Symfony 4+)
+/var/log/*
+!var/log/.gitkeep
+/var/share/
+
+# Parameters (Symfony 2/3)
+/app/config/parameters.yml
+/app/config/parameters.ini
+
+# Managed by Composer
+/app/bootstrap.php.cache
+/var/bootstrap.php.cache
+/bin/*
+!bin/console
+!bin/symfony_requirements
+/vendor/
+
+# Assets and user uploads
+/web/bundles/
+/web/uploads/
+/public/bundles/
+/public/assets/
+/assets/vendor/
+/public/build/
+
+# Compiled environment file and decryption keys (Symfony Flex)
+/.env.local.php
+/config/secrets/*/*.decrypt.private.php
+!/config/secrets/dev/dev.decrypt.private.php
+!/config/secrets/test/test.decrypt.private.php
+
+# PHPUnit
+/app/phpunit.xml
+/phpunit.xml
+.phpunit
+.phpunit.cache/
+.phpunit.result.cache
+
+# Build data
+/build/
+
+# Composer PHAR
+/composer.phar
+
+# Backup entities generated with doctrine:generate:entities command
+**/Entity/*~
+
+# Embedded web-server pid file
+/.web-server-pid
