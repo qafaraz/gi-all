@@ -1,0 +1,21 @@
+# TestComplete
+# website: https://smartbear.com/product/testcomplete/
+# docs: https://support.smartbear.com/testcomplete/docs/index.html
+# description: SmartBear TestComplete automated UI testing IDE ignoring tester-specific local settings, execution logs, type libraries, and backups.
+
+# Tester-specific settings
+*.tcCFGExtender
+*.tcLS
+
+# Type library declarations
+*.tlb
+
+# Log files and default execution log directory
+*.tcLogs
+Log/
+
+# Backup files
+*.bak
+
+# Test Visualizer index files (optional — uncomment if Visualizer frames are not shared via SCC)
+# *.tcVis
