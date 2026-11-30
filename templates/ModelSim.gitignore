@@ -1,0 +1,36 @@
+# ModelSim
+# website: https://www.siemens.com/en-us/products/ic/questa-one/simulation/questa-one-sim/
+# docs: https://docs.altera.com/r/docs/683669/current
+# description: ModelSim and QuestaSim HDL simulation tool ignoring compiled libraries, waveform databases, coverage reports, transcripts, and crash dumps.
+
+# Compiled libraries, build outputs, and backups
+work/
+qrun.out/
+*.mti
+*.dat
+*.dbs
+*.psm
+*.bak
+*.cmp
+*.bsf
+
+# Waveform databases and dumps
+wlf*
+*.wlf
+*.vcd
+*.vcd.gz
+
+# Simulation logs, debug files, and crash dumps
+transcript*
+vsim.dbg
+*.vstf
+sc_dpiheader.h
+
+# Coverage databases and reports
+*.ucdb
+cov*/
+
+# Broad upstream patterns (uncomment for strict ModelSim-only repositories)
+# [_@]*
+# *.jpg
+# *.html
