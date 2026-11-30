@@ -1,0 +1,15 @@
+# Storybook
+# website: https://storybook.js.org
+# docs: https://storybook.js.org/docs
+# description: Storybook frontend workshop build outputs, Chromatic visual testing artifacts, and logs.
+
+# Build outputs
+storybook-static/
+.storybook/public/
+
+# Chromatic visual testing artifacts
+chromatic-build/
+chromatic-diagnostics.json
+
+# Logs
+*storybook.log
