@@ -1,0 +1,27 @@
+# GWT
+# website: https://www.gwtproject.org
+# docs: https://www.gwtproject.org/doc/latest/DevGuide.html
+# description: Google Web Toolkit (GWT) Java-to-JavaScript web framework ignoring compiled classes, package archives, unit caches, deploy artifacts, and test outputs.
+
+# Compiled class and package files
+*.class
+*.jar
+*.war
+
+# GWT caches and compiled units
+war/gwt_bree/
+gwt-unitCache/
+
+# Boilerplate generated classes
+.apt_generated/
+
+# Deployment caches and compiled server classes
+war/WEB-INF/deploy/
+war/WEB-INF/classes/
+
+# Compilation logs and JUnit test files
+.gwt/
+www-test/
+
+# Legacy GWT 1.5 temporary directory
+.gwt-tmp/
