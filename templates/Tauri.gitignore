@@ -1,0 +1,13 @@
+# Tauri
+# website: https://tauri.app
+# docs: https://v2.tauri.app/start/
+# description: Cross-platform desktop and mobile application framework ignoring Cargo build targets, generated capability schemas, and WiX Toolset installer caches.
+
+# Rust compilation output
+target/
+
+# Auto-generated capability schemas
+**/gen/schemas/
+
+# WiX Toolset cache (Windows MSI installer builds)
+WixTools/
