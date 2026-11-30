@@ -1,0 +1,42 @@
+# ExpressionEngine
+# website: https://expressionengine.com
+# docs: https://docs.expressionengine.com/latest/index.html
+# description: ExpressionEngine PHP CMS caches, runtime logs, uploaded media, and sensitive configuration.
+
+# Caches and runtime logs (EE 3+)
+system/user/cache/*
+!system/user/cache/index.html
+!system/user/cache/.htaccess
+system/user/logs/*
+!system/user/logs/index.html
+
+# Sensitive database and environment configuration
+system/user/config/config.php
+system/user/config/database.php
+
+# Core installer and system updates
+system/ee/installer_*
+
+# Uploaded media, avatars, and attachments
+images/uploads/*
+!images/uploads/index.html
+!images/uploads/.htaccess
+images/avatars/*
+!images/avatars/default/
+!images/avatars/index.html
+!images/avatars/.htaccess
+images/captchas/*
+images/member_photos/*
+images/signature_attachments/*
+images/pm_attachments/*
+images/forum_attachments/*
+
+# Image and thumbnail caches
+sized/
+thumbs/
+_thumbs/
+
+# Legacy ExpressionEngine 2.x compatibility
+system/expressionengine/config/database.php
+system/expressionengine/config/config.php
+*/expressionengine/cache/*
