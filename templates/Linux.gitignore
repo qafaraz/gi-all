@@ -12,6 +12,7 @@
 
 # Desktop and file manager metadata (KDE Dolphin / FreeDesktop Trash)
 .directory
+.Trash/
 .Trash-*
 
 # Process execution output
