@@ -1,0 +1,11 @@
+# Kate
+# website: https://kate-editor.org
+# docs: https://docs.kde.org/stable/en/applications/kate/index.html
+# description: Kate (KDE Advanced Text Editor) swap files and local project settings.
+
+# Swap files
+.*.kate-swp
+.swp.*
+
+# Local project settings
+.kateproject.local

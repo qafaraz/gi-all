@@ -1,0 +1,30 @@
+# SublimeText
+# website: https://www.sublimetext.com/
+# docs: https://www.sublimetext.com/docs/
+# description: Sublime Text cache files, user workspaces, SFTP configs, and Package Control artifacts.
+
+# Cache files
+*.tmlanguage.cache
+*.tmPreferences.cache
+*.stTheme.cache
+
+# User-specific workspace files
+*.sublime-workspace
+
+# SFTP plugin configuration
+sftp-config.json
+sftp-config-alt*.json
+
+# Package Control
+Package Control.last-run
+Package Control.ca-list
+Package Control.ca-bundle
+Package Control.system-ca-bundle
+Package Control.cache/
+Package Control.ca-certs/
+Package Control.merged-ca-bundle
+Package Control.user-ca-bundle
+bh_unicode_properties.cache
+
+# Sublime-github plugin token config
+GitHub.sublime-settings

@@ -1,0 +1,41 @@
+# Rails
+# website: https://rubyonrails.org/
+# docs: https://rubyonrails.org/docs
+# description: Ruby on Rails application logs, temporary files, SQLite databases, Active Storage uploads, and compiled assets.
+
+# Compiled Ruby, patch backups, and test artifacts
+*.rbc
+*.orig
+capybara-*.html
+pickle-email-*.html
+rerun.txt
+.rspec-local
+/coverage/
+/spec/tmp
+
+# SQLite databases
+/db/*.sqlite3
+/db/*.sqlite3-journal
+/db/*.sqlite3-shm
+/db/*.sqlite3-wal
+/db/*.sqlite3-[0-9]*
+
+# Logs and temporary files
+/log/*
+!/log/.keep
+/tmp/*
+!/tmp/.keep
+
+# Legacy initializer secret and local debugger/server files
+config/initializers/secret_token.rb
+.byebug_history
+.powenv
+
+# Compiled assets, packs, and Active Storage uploads
+/public/assets
+/public/packs
+/public/packs-test
+/public/system
+/public/uploads
+/storage/*
+!/storage/.keep

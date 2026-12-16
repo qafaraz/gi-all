@@ -1,0 +1,27 @@
+# Spring
+# website: https://spring.io/
+# docs: https://docs.spring.io/spring-framework/reference/
+# description: Spring Framework and Spring Boot build outputs, local profile overrides, logs, and temporary files.
+
+# Build outputs (keep src/*/target and src/*/build)
+target/
+!**/src/main/**/target/
+!**/src/test/**/target/
+build/
+**/build/
+!**/src/**/build/
+
+# Spring Boot generated guide and local configuration overrides
+HELP.md
+*.properties.local
+application-local.properties
+application-local.yml
+application-local.yaml
+
+# Logs and temporary files
+logs/
+*.log
+*.log.*
+spring.log*
+*.tmp
+*.temp
