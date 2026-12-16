@@ -1,6 +1,49 @@
-config.php
+# OpenCart
+# website: https://www.opencart.com
+# docs: https://docs.opencart.com
+# description: OpenCart e-commerce platform configuration, cache, storage, uploads, and vQmod runtime artifacts.
+
+# Configuration and install lock
+.htaccess
+/config.php
 admin/config.php
+/upload/.htaccess
+/upload/config.php
+/upload/admin/config.php
+/upload/install.lock
+
+# Keep directory index placeholders
+!index.html
+
+# Public assets, cache, and runtime directories (OpenCart 2.x/3.x/4.x)
+download/
+image/data/
 image/cache/
 system/cache/
 system/logs/
-download/
+system/storage/
+/upload/catalog/view/data/*
+!/upload/catalog/view/data/index.html
+/upload/catalog/view/html/*
+!/upload/catalog/view/html/index.html
+/upload/shop/*
+/upload/image/cache/*
+!/upload/image/cache/index.html
+/upload/system/storage/backup/*
+!/upload/system/storage/backup/index.html
+/upload/system/storage/cache/*
+!/upload/system/storage/cache/index.html
+/upload/system/storage/download/*
+!/upload/system/storage/download/index.html
+/upload/system/storage/logs/*
+!/upload/system/storage/logs/index.html
+/upload/system/storage/session/*
+!/upload/system/storage/session/index.html
+/upload/system/storage/upload/*
+!/upload/system/storage/upload/index.html
+
+# vQmod
+vqmod/logs/*
+vqmod/vqcache/*
+vqmod/checked.cache
+vqmod/mods.cache

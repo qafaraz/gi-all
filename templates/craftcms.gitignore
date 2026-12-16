@@ -1,6 +1,13 @@
-/vendor/
-/node_modules/
-/storage/
-/.env
-/web/cpresources/
-/config/license.key
+# CraftCMS
+# website: https://craftcms.com/
+# docs: https://craftcms.com/docs/
+# description: Craft CMS runtime storage, Control Panel published assets, and legacy Craft 2 storage files.
+
+# Craft 3/4/5 runtime and assets
+/storage/*
+!/storage/rebrand/
+cpresources/*
+
+# Craft 2 legacy storage
+/craft/storage/*
+!/craft/storage/rebrand

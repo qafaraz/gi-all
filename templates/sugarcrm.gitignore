@@ -1,2 +1,32 @@
-cache/
-*.lic
+# SugarCRM
+# website: https://sugarai.com/
+# docs: https://support.sugarai.com/documentation/
+# description: SugarCRM platform configuration, cache, compiled custom extensions, logs, and upload directories.
+
+# Configuration and upgrade scripts
+/.htaccess
+/config.php
+/config_override.php
+/config_si.php
+/silentUpgrade*.php
+
+# Cache
+/cache/*
+!/cache/index.html
+
+# Custom generated extensions and temporary workspace
+/custom/application/Ext/
+/custom/modules/*/Ext/
+/custom/history/
+/custom/modulebuilder/
+/custom/working/
+/custom/blowfish/
+/custom/modules/Connectors/connectors/sources/ext/*/*/config.php
+
+# Logs
+*.log
+
+# Uploads and backups
+/upload/*
+!/upload/index.html
+/upload_backup/

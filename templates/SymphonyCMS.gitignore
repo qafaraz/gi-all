@@ -1,0 +1,18 @@
+# SymphonyCMS
+# website: https://github.com/symphonycms/symphonycms
+# docs: https://github.com/symphonycms/symphonycms/wiki
+# description: Symphony CMS core directory, manifest runtime cache/logs, uploads, and installation logs.
+
+# Core CMS and environment rewrite rules
+.htaccess
+symphony/
+
+# Manifest runtime cache, logs, and temporary files
+manifest/cache/
+manifest/logs/
+manifest/tmp/
+
+# Uploads and installation logs
+workspace/uploads/
+install/logs/
+install-log.txt
