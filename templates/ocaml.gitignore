@@ -23,6 +23,9 @@
 *.annot
 .merlin
 
+# Menhir parser generator conflict explanations
+*.conflicts
+
 # Dune and ocamlbuild build targets
 _build/
 *.install

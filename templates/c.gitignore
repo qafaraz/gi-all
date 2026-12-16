@@ -54,7 +54,6 @@
 modules.order
 Module.symvers
 Mkfile.old
-dkms.conf
 
 # Debug information files
 *.dwo

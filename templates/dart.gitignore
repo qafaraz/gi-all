@@ -5,7 +5,6 @@
 
 # Pub artifacts and dependencies
 .dart_tool/
-.packages
 .pub/
 .pub-cache/
 pubspec.lock
