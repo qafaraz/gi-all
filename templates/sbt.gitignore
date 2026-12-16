@@ -20,5 +20,6 @@ project/plugins/project/
 .cache
 .lib/
 
-# Build Server Protocol (BSP)
+# Build Server Protocol (BSP) and Bloop
 .bsp/
+.bloop/
