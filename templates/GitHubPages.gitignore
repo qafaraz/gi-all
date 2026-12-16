@@ -1,0 +1,14 @@
+# GitHubPages
+# website: https://pages.github.com/
+# docs: https://docs.github.com/en/pages
+# description: GitHub Pages Jekyll build output, cache directories, local Bundler vendor folder, and Gemfile.lock.
+
+# Jekyll build and cache directories
+_site/
+.sass-cache/
+.jekyll-cache/
+.jekyll-metadata
+
+# Bundler and GitHub Pages pages-gem lockfile
+/vendor
+Gemfile.lock
