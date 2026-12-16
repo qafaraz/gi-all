@@ -1,0 +1,21 @@
+# PICO-8
+# website: https://www.lexaloffle.com/pico-8.php
+# docs: https://www.lexaloffle.com/dl/docs/pico-8_manual.html
+# description: PICO-8 fantasy console ignoring exported binary/HTML build directories, raw ROM exports, cartridge save data, and local backups.
+
+# Exported binary and web player directories
+*.bin/
+*_html/
+
+# Raw 32KB binary cartridge exports
+*.p8.rom
+
+# Persistent cartridge save data (CARTDATA)
+cdata/
+*.cdata
+
+# Local automatic backups (when running with -home in workspace)
+backup/
+
+# PNG-encoded cartridge builds (uncomment if tracking .p8 text sources only)
+# *.p8.png

@@ -1,0 +1,38 @@
+# V
+# website: https://vlang.io/
+# docs: https://docs.vlang.io/
+# description: V programming language ignoring compiled binaries, shared/static libraries, transpiled C intermediates, test coverage temps, docs output, and VLS logs.
+
+# Compiled binaries and binary output folder
+*.exe
+*.exe~
+*.out
+bin/
+
+# Shared, static libraries, and object files
+*.o
+*.obj
+*.so
+*.dylib
+*.dll
+*.lib
+*.exp
+
+# Debug symbols and incremental linker artifacts
+*.ilk
+*.pdb
+
+# Transpiled C intermediates and self-compile caches
+*.v.c
+*.tmp.c
+.*.v3cc.*
+
+# REPL, test coverage, documentation, and language server outputs
+.vrepl_temp.v
+.noprefix.vrepl_temp*
+.vtmp_cov_*/
+_docs/
+vls.log
+
+# Backup files
+*.bak

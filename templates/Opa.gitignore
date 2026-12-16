@@ -1,0 +1,23 @@
+# Opa
+# website: http://opalang.org/
+# docs: https://github.com/MLstate/opalang/wiki
+# description: Opa full-stack web programming language ignoring build targets, dependency tracks, compiled plugins/packages, API signatures, debuggers, and logs.
+
+# Build targets and dependency tracking
+_build
+_tracks
+
+# JS debugger output
+opa-debug-js
+
+# Compiled plugins, packages, dumps, and API files
+*.opp
+*.opx
+*.opx.broken
+*.dump
+*.api
+*.api-txt
+
+# Compiled executables and runtime logs
+*.exe
+*.log

@@ -1,5 +1,19 @@
-Cache/
-Output/
-Source/packages.lock.json
-Packages/
-.vs/
+# FlaxEngine
+# website: https://flaxengine.com/
+# docs: https://docs.flaxengine.com/
+# description: Flax Engine game development build, cache, log, generated source, and editor layout artifacts.
+
+# Flax project build, cache, and runtime directories
+/Binaries/
+/Cache/
+/Logs/
+/Output/
+/Screenshots/
+/Source/obj/
+
+# Generated code and hot-reload artifacts
+*.HotReload.*
+Source/*.Gen.*
+
+# Local editor layout
+imgui.ini
