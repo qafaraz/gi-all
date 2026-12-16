@@ -1,0 +1,24 @@
+# CFWheels
+# website: https://wheels.dev/
+# docs: https://guides.wheels.dev/
+# description: CFWheels (Wheels) CFML MVC framework plugin, upload, migration, and asset bundler artifacts.
+
+# Unpacked plugins and vendor dependencies
+plugins/**/*
+/vendor/*
+!/vendor/wheels/
+
+# Uploads, temporary files, and runtime logs
+files
+/temp/
+public/logs/
+public/wheels-docs/
+
+# Database and migration SQL outputs
+/db/
+db/sql
+/migrator/sql/
+
+# AssetBundler generated bundles
+javascripts/bundles
+stylesheets/bundles

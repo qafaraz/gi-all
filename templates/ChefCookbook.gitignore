@@ -1,0 +1,16 @@
+# ChefCookbook
+# website: https://www.chef.io/
+# docs: https://docs.chef.io/
+# description: Chef Infra cookbook Test Kitchen, Policyfile, Berkshelf, and local Chef runtime artifacts.
+
+# Test Kitchen
+.kitchen/
+kitchen.local.yml
+.kitchen.local.yml
+
+# Chef Infra, Policyfile, and Berkshelf
+/cookbooks
+.chef/
+.zero-knife.rb
+Berksfile.lock
+Policyfile.lock.json

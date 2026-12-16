@@ -1,0 +1,12 @@
+# CodeSniffer
+# website: https://github.com/PHPCSStandards/PHP_CodeSniffer
+# docs: https://github.com/PHPCSStandards/PHP_CodeSniffer/wiki
+# description: PHP_CodeSniffer (phpcs/phpcbf) cache files, local runtime config, and WordPress Coding Standards directory.
+
+# Cache and local configuration
+.phpcs.cache
+.phpcs-cache
+CodeSniffer.conf
+
+# Coding standards directories
+/wpcs/*
