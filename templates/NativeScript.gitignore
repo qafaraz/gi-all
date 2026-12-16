@@ -1,5 +1,14 @@
-node_modules/
+# NativeScript
+# website: https://nativescript.org/
+# docs: https://docs.nativescript.org/
+# description: NativeScript cross-platform mobile framework generated native platforms, hooks, and CLI workspace artifacts.
+
+# Generated native platforms and hooks
 platforms/
 hooks/
-!app/tns_modules
-!app/App_Resources
+
+# CLI workspace, migration backups, and typings
+.cloud
+.update_backup
+tmp/
+typings/

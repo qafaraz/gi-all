@@ -1,5 +1,14 @@
-www/
-.sourcemaps/
-platforms/
-plugins/
-.ionic/
+# Ionic
+# website: https://ionicframework.com/
+# docs: https://ionicframework.com/docs/
+# description: Ionic Framework CLI state, web build output, sourcemaps, and legacy Cordova directories.
+
+# Ionic CLI and build output
+/.ionic/
+/.versions
+/www/
+/.sourcemaps/
+
+# Legacy Cordova directories (Ionic v3/v4)
+/platforms/
+/plugins/
