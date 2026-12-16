@@ -1,0 +1,10 @@
+# Kubernetes
+# website: https://kubernetes.io/
+# docs: https://kubernetes.io/docs/home/
+# description: Kubernetes CLI cache directory and local kubeconfig cluster credential files.
+
+# Kubectl cache and local kubeconfig files
+.kube/
+kubeconfig
+kubeconfig.yml
+*.kubeconfig

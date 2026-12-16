@@ -1,0 +1,17 @@
+# Helm
+# website: https://helm.sh/
+# docs: https://helm.sh/docs/
+# description: Helm chart downloaded dependencies, lockfiles, local value overrides, and packaged archives.
+
+# Chart dependencies and lockfiles
+charts/
+Chart.lock
+requirements.lock
+
+# Local values overrides
+values.local.yaml
+values.local.yml
+
+# Packaged chart archives and provenance files
+*.tgz
+*.prov
