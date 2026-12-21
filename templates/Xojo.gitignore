@@ -1,10 +1,19 @@
-# Xojo (formerly REALbasic and Real Studio)
+# Xojo
+# website: https://www.xojo.com/
+# docs: https://documentation.xojo.com/
+# description: Xojo (formerly REALbasic and Real Studio) cross-platform IDE build outputs, debug bundles, UI state, and obsolete project files.
+
+# Build outputs
 Builds - */
+
+# Debug builds and libraries
 *.debug
 *.debug.app
 Debug*.exe
 Debug*/Debug*.exe
 Debug*/Debug*\ Libs
-*.rbuistate
+
+# IDE UI state and obsolete files
 *.xojo_uistate
+*.rbuistate
 *.obsolete*

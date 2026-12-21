@@ -1,0 +1,22 @@
+# Stata
+# website: https://www.stata.com/
+# docs: https://www.stata.com/features/documentation/
+# description: Stata statistical software datasets, framesets, graphs, logs, estimation results, compiled Mata objects, and editor backup files.
+
+# Datasets, framesets, and saved estimation results
+*.dta
+*.dtas
+*.ster
+
+# Graphs, logs, and project/SEM artifacts
+*.gph
+*.log
+*.smcl
+*.stpr
+*.stsem
+
+# Compiled Mata object files
+*.mo
+
+# Do-file Editor auto-backup swap files
+~*.stswp

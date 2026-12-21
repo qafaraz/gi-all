@@ -1,0 +1,25 @@
+# Rhodes / RhoMobile
+# website: https://tau-platform.com/en/
+# docs: https://github.com/rhomobile/rhomobile-docs
+# description: Rhodes and RhoMobile cross-platform mobile framework build outputs, simulator artifacts, generated APIs, and logs.
+
+# Build outputs and packages
+bin/libs/
+bin/RhoBundle/
+bin/tmp/
+bin/target/
+bin/*.ap_
+public/api/generated/
+.cbc
+
+# Simulator and logs
+rhosimulator/
+sim-*
+rholog.txt
+RhoLog.txt
+rholog-*
+
+# Local SDK and build configuration
+rhobuild.yml
+rhobuild.*.yml
+lastbuildoptions.yml
