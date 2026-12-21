@@ -1,0 +1,12 @@
+# CoffeeScript
+# website: https://coffeescript.org
+# docs: https://coffeescript.org/#introduction
+# description: CoffeeScript compiler source maps and interactive REPL history files.
+
+# Compiler source maps (coffee --map)
+*.js.map
+*.coffee.map
+*.litcoffee.map
+
+# Interactive REPL history
+.coffee_history

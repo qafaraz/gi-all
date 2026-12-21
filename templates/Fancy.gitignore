@@ -1,0 +1,11 @@
+# Fancy
+# website: https://github.com/bakkdoor/fancy
+# docs: https://github.com/bakkdoor/fancy/wiki
+# description: Fancy programming language (Rubinius VM) compiled bytecode files and runtime cache directories.
+
+# Compiled Fancy and Rubinius bytecode
+*.fyc
+*.rbc
+
+# Rubinius bytecode cache directory
+.rbx/

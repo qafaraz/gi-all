@@ -1,0 +1,39 @@
+# Common Lisp
+# website: https://common-lisp.net/
+# docs: https://common-lisp.net/documentation
+# description: Common Lisp compiled FASL binaries across major implementations, temporary files, and local Qlot/Quicklisp dependencies.
+
+# Compiled FASL and temporary files
+*.FASL
+*.fasl
+*.lisp-temp
+
+# Clozure CL (CCL) compiled files
+*.dfsl
+*.pfsl
+*.d64fsl
+*.p64fsl
+*.lx64fsl
+*.lx32fsl
+*.dx64fsl
+*.dx32fsl
+*.fx64fsl
+*.fx32fsl
+*.sx64fsl
+*.sx32fsl
+*.wx64fsl
+*.wx32fsl
+*.armfsl
+*.la64fsl
+*.da64fsl
+
+# Other implementation compiled files (CLISP, ECL, CMUCL, ABCL, LispWorks)
+*.fas
+*.x86f
+*.abcl
+*.ufasl
+*.64ufasl
+
+# Local dependency managers (Qlot and Quicklisp)
+.qlot/
+quicklisp/
