@@ -1,0 +1,13 @@
+# ReScript
+# website: https://rescript-lang.org
+# docs: https://rescript-lang.org/docs/manual/introduction/
+# description: ReScript compiler build output directory, build lock files, and legacy editor metadata.
+
+# ReScript compiler build outputs
+/lib/
+
+# Build lock file
+.bsb.lock
+
+# Legacy editor metadata
+.merlin

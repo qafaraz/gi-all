@@ -1,0 +1,22 @@
+# PureScript
+# website: https://www.purescript.org/
+# docs: https://github.com/purescript/documentation
+# description: PureScript compiler outputs, Spago and Pulp caches, REPL state, and generated documentation.
+
+# Compiler and backend outputs
+output/
+output-es/
+generated-docs/
+
+# Package manager and build tool caches
+.spago/
+.pulp-cache/
+.psc-package/
+
+# REPL, IDE server, and compiler tooling state
+.psci_modules/
+.psci
+.psci_history
+.psc-ide-port
+.purs-ide-port
+.psa-stash
