@@ -1,7 +1,0 @@
-*.root
-*.d
-*.so
-*.pcm
-*.rdict
-G__*.cxx
-G__*.h
