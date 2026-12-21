@@ -1,0 +1,22 @@
+# React Native
+# website: https://reactnative.dev/
+# docs: https://reactnative.dev/docs/getting-started
+# description: React Native CLI framework Metro bundles, CocoaPods dependencies, and native iOS and Android build outputs.
+
+# Metro bundler and JS bundle artifacts
+*.jsbundle
+.metro-health-check*
+
+# iOS native build outputs and CocoaPods
+/ios/Pods/
+/ios/build/
+/ios/DerivedData/
+**/.xcode.env.local
+
+# Android native build outputs and local SDK configuration
+/android/.gradle/
+/android/build/
+/android/app/build/
+/android/.cxx/
+/android/.kotlin/
+/android/local.properties

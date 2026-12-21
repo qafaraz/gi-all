@@ -1,0 +1,23 @@
+# Expo
+# website: https://expo.dev/
+# docs: https://docs.expo.dev/
+# description: Expo framework runtime state, web/export build outputs, prebuild backups, and generated native directories.
+
+# Expo runtime state and caches
+.expo/
+.expo-shared/
+*.expo
+*.tunnel
+
+# Web and export build outputs
+dist/
+web-build/
+
+# TypeScript env declarations and Metro health check
+expo-env.d.ts
+.metro-health-check*
+
+# Prebuild backups and generated native directories (CNG)
+*.orig.*
+/ios/
+/android/
