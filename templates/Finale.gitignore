@@ -1,0 +1,26 @@
+# Finale
+# website: https://www.finalemusic.com/
+# docs: https://makemusic.zendesk.com/hc/en-us
+# description: MakeMusic Finale music notation software automatic backups, auto-save recovery files, duplicate score copies, and exported print/audio outputs.
+
+# Automatic backups and auto-save recovery files
+*.bakx
+*.asvx
+*.bak
+*.asv
+
+# Duplicate copy bug artifacts
+*copy.musx
+*copy.mus
+
+# Exported print and score files
+*.pdf
+*.ps
+
+# Exported MIDI and audio renders
+*.mid
+*.midi
+*.mp3
+*.aif
+*.aiff
+*.wav

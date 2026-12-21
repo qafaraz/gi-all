@@ -1,0 +1,14 @@
+# SketchUp
+# website: https://sketchup.trimble.com/en
+# docs: https://help.sketchup.com/en
+# description: SketchUp 3D modeling and LayOut backup files generated automatically on save across Windows and macOS.
+
+# SketchUp model backup files (Windows and macOS)
+*.skb
+*~.skp
+*.skp~
+
+# LayOut document backup files (Windows and macOS)
+Backup of *.layout
+*~.layout
+*.layout~

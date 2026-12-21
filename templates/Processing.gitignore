@@ -1,0 +1,26 @@
+# Processing
+# website: https://processing.org/
+# docs: https://processing.org/reference/
+# description: Processing creative coding environment exported desktop applications, legacy applets, and compiled sketch build outputs.
+
+# Compiled sketch outputs
+out/
+
+# Exported applications (Processing 4+)
+windows-amd64/
+macos-x86_64/
+macos-aarch64/
+linux-amd64/
+linux-arm/
+linux-arm64/
+linux-aarch64/
+
+# Legacy exported applications and applets (Processing 1-3)
+application.windows32/
+application.windows64/
+application.macosx/
+application.linux32/
+application.linux64/
+application.linux-arm64/
+application.linux-armv6hf/
+applet/
