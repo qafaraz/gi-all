@@ -1,0 +1,23 @@
+# Remix
+# website: https://remix.run/
+# docs: https://docs.remix.run/
+# description: Remix full-stack web framework build outputs, compiler caches, generated route types, and Cloudflare Pages functions.
+
+# Build outputs and compiler cache
+/.cache/
+/build/
+/public/build/
+/dist/
+/tmp/
+
+# React Router v7 generated types and metadata
+/.react-router/
+
+# Local template SQLite database (Remix v3)
+db/*.sqlite
+
+# Remix Cloudflare Pages generated functions
+/functions/\[\[path\]\].js
+/functions/\[\[path\]\].js.map
+/functions/metafile.*
+/functions/version.txt

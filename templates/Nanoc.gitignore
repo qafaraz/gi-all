@@ -1,0 +1,14 @@
+# Nanoc
+# website: https://nanoc.denisdefreyne.com/
+# docs: https://nanoc.denisdefreyne.com/about/
+# description: Nanoc static-site generator compiled output, output diffs, internal build caches, and crash logs.
+
+# Compiled output and diffs
+output/
+output.diff
+
+# Temporary cache directory
+tmp/nanoc/
+
+# Crash logs
+crash.log

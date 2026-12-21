@@ -1,0 +1,20 @@
+# Vue
+# website: https://vuejs.org/
+# docs: https://vuejs.org/guide/introduction.html
+# description: Vue.js progressive JavaScript framework build outputs, SSR bundles, caches, and test coverage artifacts.
+
+# Build outputs
+dist/
+dist-ssr/
+
+# Local overrides
+*.local
+
+# Caches and TypeScript build info
+*.tsbuildinfo
+.eslintcache
+*.timestamp-*.mjs
+*.timestamp-*.cjs
+
+# Test coverage
+coverage/

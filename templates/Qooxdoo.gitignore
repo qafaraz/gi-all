@@ -1,0 +1,16 @@
+# qooxdoo
+# website: https://qooxdoo.org/
+# docs: https://qooxdoo.org/documentation/
+# description: qooxdoo universal JavaScript framework compiled outputs, package caches, and legacy generator artifacts.
+
+# qooxdoo 6/7+ CLI compiler outputs and packages
+/compiled/
+/qx_packages/
+.package-cache.json
+
+# Legacy qooxdoo generator caches, API docs, and inspector
+cache
+cache-downloads
+inspector
+api
+source/inspector.html

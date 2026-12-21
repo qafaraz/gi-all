@@ -1,0 +1,15 @@
+# Vite
+# website: https://vite.dev/
+# docs: https://vite.dev/guide/
+# description: Vite frontend build tool production and SSR outputs, local config overrides, and temporary bundled config files.
+
+# Build outputs
+dist/
+dist-ssr/
+
+# Local overrides
+*.local
+
+# Temporary bundled Vite config files
+*.timestamp-*.mjs
+*.timestamp-*.cjs
