@@ -1,0 +1,35 @@
+# Laminas
+# website: https://getlaminas.org
+# docs: https://docs.laminas.dev
+# description: Laminas Project (formerly Zend Framework) PHP MVC and Mezzio framework local configurations, runtime caches, logs, Doctrine proxies, and dependencies.
+
+# Dependencies
+/vendor/
+composer.phar
+
+# Local and development mode configuration
+/config/development.config.php
+/config/autoload/local.php
+/config/autoload/*.local.php
+/config/autoload/local-development.php
+/config/autoload/*.local-development.php
+
+# Runtime cache, logs, sessions, and temporary data
+/data/cache/*
+!/data/cache/.gitkeep
+/data/logs/*
+!/data/logs/.gitkeep
+/data/sessions/*
+!/data/sessions/.gitkeep
+/data/tmp/*
+!/data/tmp/.gitkeep
+/data/config-cache.php
+
+# Doctrine ORM Module
+/data/DoctrineORMModule/Proxy/*
+!/data/DoctrineORMModule/Proxy/.gitkeep
+/data/DoctrineORMModule/cache/*
+!/data/DoctrineORMModule/cache/.gitkeep
+
+# Compiled Gettext translations
+*.mo

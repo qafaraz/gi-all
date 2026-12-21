@@ -1,0 +1,16 @@
+# Optimizely
+# website: https://www.optimizely.com
+# docs: https://docs.optimizely.com
+# description: Optimizely CMS (formerly EPiServer) license files, runtime application data, local blob storage, and protected shell modules.
+
+# Machine- and domain-bound license files
+*[Ll]icense.config
+
+# Local runtime data, databases, search indexes, and file blobs
+**/App_Data/
+
+# Auto-extracted protected CMS UI shell modules
+**/modules/_protected/
+
+# Runtime error logs
+EPiServerErrors.log*
