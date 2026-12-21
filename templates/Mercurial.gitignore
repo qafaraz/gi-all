@@ -1,0 +1,22 @@
+# Mercurial
+# website: https://www.mercurial-scm.org/
+# docs: https://www.mercurial-scm.org/doc/hg.1.html
+# description: Mercurial (hg) distributed version control repository metadata, extension configs, and merge/revert artifacts.
+
+# Repository metadata and core dotfiles
+.hg/
+.hgignore
+.hgsigs
+.hgsub
+.hgsubstate
+.hgtags
+
+# Official extensions and archive metadata
+.hgeol
+.hglfs
+.hglf/
+.hg_archival.txt
+
+# Revert backups and rejected patch hunks
+*.orig
+*.rej

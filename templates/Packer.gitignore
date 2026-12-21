@@ -1,0 +1,21 @@
+# Packer
+# website: https://developer.hashicorp.com/packer
+# docs: https://developer.hashicorp.com/packer/docs
+# description: HashiCorp Packer machine image builder cache, crash logs, sensitive variable files, and built artifacts.
+
+# Cache objects
+packer_cache/
+
+# Crash logs
+crash.log
+crash.*.log
+
+# Variable files (may contain sensitive data)
+*.pkrvars.hcl
+*.pkrvars.json
+!*.pkrvars.hcl.example
+!*.pkrvars.json.example
+
+# Built image artifacts and boxes
+*.box
+output-*/

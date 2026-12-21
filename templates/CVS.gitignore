@@ -1,0 +1,15 @@
+# CVS
+# website: https://en.wikipedia.org/wiki/Concurrent_Versions_System
+# docs: https://manpages.debian.org/stable/cvs/cvs.1.en.html
+# description: Concurrent Versions System (CVS) working copy metadata directories, ignore files, logs, and merge conflict backups.
+
+# CVS administrative directories
+CVS/
+CVS.adm/
+
+# CVS ignore files and logs
+.cvsignore
+cvslog.*
+
+# Merge conflict backup files (cvs update)
+.#*

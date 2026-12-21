@@ -1,0 +1,28 @@
+# Jenkins Home
+# website: https://www.jenkins.io
+# docs: https://www.jenkins.io/doc/book/system-administration/backing-up/
+# description: Jenkins controller JENKINS_HOME directory ignore rules tracking root XML, job, and node configurations while excluding builds, workspaces, caches, and secrets.
+
+# Ignore all JENKINS_HOME entries except jobs, nodes, root XML configs, and .gitignore
+/*
+!/jobs
+!/nodes
+!/.gitignore
+!/*.xml
+
+# Ignore files inside jobs and nodes subdirectories except folders
+jobs/**
+!jobs/**/
+nodes/**
+!nodes/**/
+
+# Exclude build history and multibranch indexing directories for Git performance
+builds
+indexing
+
+# Track only config.xml files within allowed subdirectories
+!config.xml
+
+# Ignore job workspaces and concurrent/pipeline temporary workspace directories
+jobs/**/*workspace
+jobs/**/*workspace@*
