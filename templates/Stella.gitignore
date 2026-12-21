@@ -1,0 +1,20 @@
+# Stella
+# website: https://stella-emu.github.io/
+# docs: https://stella-emu.github.io/docs/index.html
+# description: Atari 2600 (Stella) and Atari 7800 ROM binaries, DASM/cc65 assembler outputs, and Stella debugger artifacts.
+
+# Atari 2600 and 7800 ROM binaries
+*.a26
+*.a78
+*.bin
+*.rom
+a.out
+
+# Assembler and linker outputs (DASM & cc65)
+obj/
+*.o
+*.lst
+*.sym
+*.map
+*.dbg
+*.lbl

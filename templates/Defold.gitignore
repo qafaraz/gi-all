@@ -1,0 +1,15 @@
+# Defold
+# website: https://defold.com/
+# docs: https://defold.com/manuals/
+# description: Defold cross-platform game engine build outputs, internal cache, local editor settings, and compiled archives.
+
+# Defold editor settings, internal cache, and build outputs
+/.editor_settings
+/.internal/
+/build/
+builtins/
+
+# Compiled game archive and manifest files
+*.arcd
+*.arci
+*.dmanifest

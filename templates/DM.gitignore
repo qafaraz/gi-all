@@ -1,0 +1,15 @@
+# DM
+# website: https://www.byond.com/
+# docs: https://www.byond.com/docs/ref/
+# description: BYOND Dream Maker (DM) game engine compiled binaries, resource caches, lock files, and packaged archives.
+
+# Compiled binaries and resource caches
+*.dmb
+*.rsc
+
+# Dream Maker IDE state and lock files
+*.int
+*.lk
+
+# Packaged distribution archives
+*.zip
