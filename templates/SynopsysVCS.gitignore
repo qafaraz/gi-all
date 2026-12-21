@@ -1,0 +1,34 @@
+# Synopsys VCS
+# website: https://www.synopsys.com/verification/simulation/vcs.html
+# docs: https://www.synopsys.com/content/dam/synopsys/verification/datasheets/vcs-datasheet.pdf
+# description: Synopsys VCS and Verdi HDL simulation executables, analysis databases, waveforms, coverage reports, and debug logs.
+
+# Waveform dumps
+*.vcd
+*.vpd
+*.evcd
+*.fsdb
+
+# Simulation executables, analysis databases, and build directories
+simv
+*.daidir/
+simv.db.dir/
+AN.DB/
+csrc/
+vc_hdrs.h
+
+# Coverage databases and reports
+*.vdb/
+urgReport/
+vdCovLog/
+
+# DVE, Verdi, and UCLI debug session files
+DVEfiles/
+ucli.key
+verdiLog/
+novas.conf
+novas.rc
+novas_dump.log
+
+# Simulation logs
+*.log
