@@ -1,0 +1,15 @@
+# KDevelop
+# website: https://kdevelop.org/
+# docs: https://docs.kde.org/stable_kf6/en/kdevelop/kdevelop/index.html
+# description: KDevelop IDE project files, developer workspace settings, local include paths, and legacy KDevelop 3 session artifacts.
+
+# Project and workspace files (KDevelop 4/5/6)
+*.kdev4
+.kdev4/
+.kdev_include_paths
+
+# Legacy KDevelop 3 project and session files
+*.kdevelop
+*.kdevelop.filelist
+*.kdevelop.pcs
+*.kdevses

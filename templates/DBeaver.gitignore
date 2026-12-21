@@ -1,0 +1,12 @@
+# DBeaver
+# website: https://dbeaver.io/
+# docs: https://dbeaver.com/docs/dbeaver/
+# description: DBeaver universal database IDE project metadata, encrypted credential stores, and legacy data source files.
+
+# Project metadata, connections, and encrypted credentials
+.dbeaver/
+credentials-config.json
+
+# Legacy DBeaver data source files (< 6.1)
+.dbeaver-data-sources*.xml
+.dbeaver-data-sources*.json

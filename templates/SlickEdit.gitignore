@@ -1,0 +1,17 @@
+# SlickEdit
+# website: https://www.slickedit.com
+# docs: https://www.slickedit.com/support
+# description: SlickEdit workspace, project, session auto-restore history, and Context Tagging database files.
+
+# Workspace and project files
+*.vpw
+*.vpj
+
+# Workspace history and auto-restore files
+*.vpwhist
+*.vpwhistu
+*.vpwhistxml
+*.vpwhistuxml
+
+# Context Tagging database
+*.vtg

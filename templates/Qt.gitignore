@@ -1,0 +1,46 @@
+# Qt
+# website: https://www.qt.io
+# docs: https://doc.qt.io
+# description: Qt framework and Qt Creator build artifacts, meta-object compiler outputs, QML caches, and local IDE user settings.
+
+# Build directories and qmake generated files
+build/
+*build-*
+Makefile*
+/.qmake.cache
+/.qmake.stash
+object_script.*.Release
+object_script.*.Debug
+*_plugin_import.cpp
+*.prl
+
+# Qt meta-object, resource, UI, and translation outputs
+*.moc
+moc_*.cpp
+moc_*.h
+qrc_*.cpp
+ui_*.h
+*.qm
+
+# QML cache and language server
+*.qmlc
+*.jsc
+*_qmlcache.qrc
+*.qmlls.ini
+
+# Qt unit tests
+target_wrapper.*
+
+# Qt Creator user and project settings
+*.pro.user
+*.pro.user.*
+*.qbs.user
+*.qbs.user.*
+*.qmlproject.user
+*.qmlproject.user.*
+CMakeLists.txt.user*
+*creator.user*
+*.autosave
+
+# Qt Creator compilation database
+compile_commands.json
