@@ -1,0 +1,44 @@
+# EAGLE
+# website: https://www.autodesk.com/products/fusion-360/overview
+# docs: https://help.autodesk.com/view/fusion360/ENU/
+# description: Autodesk EAGLE (now Fusion Electronics) PCB design backups, lock files, local project settings, autorouter intermediates, and CAM outputs.
+
+# Automatic backup files (board, schematic, library)
+*.b#*
+*.s#*
+*.l#*
+*.b$*
+*.s$*
+*.l$*
+
+# File locks (EAGLE 7.x+)
+*.lck
+
+# Local project settings (contains local paths and editor state)
+eagle.epf
+
+# Autorouter files
+*.pro
+*.job
+
+# CAM processor outputs (Gerber, Excellon drill, and info files)
+*.$$$
+*.cmp
+*.crc
+*.crs
+*.drd
+*.drd.*
+*.dri
+*.drl
+*.eps
+*.ger
+*.gpi
+*.info
+*.l15
+*.ly2
+*.plc
+*.pls
+*.sol
+*.stc
+*.sts
+*.xln

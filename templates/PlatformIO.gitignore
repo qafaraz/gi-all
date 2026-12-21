@@ -1,0 +1,17 @@
+# PlatformIO
+# website: https://platformio.org
+# docs: https://docs.piolabs.com
+# description: PlatformIO embedded development workspace artifacts, legacy build directories, compilation databases, and device monitor logs.
+
+# Workspace, build outputs, and downloaded library dependencies
+.pio/
+
+# Legacy workspace directories (PlatformIO Core < 4.0)
+.pioenvs/
+.piolibdeps/
+
+# Generated compilation database (pio run -t compiledb)
+compile_commands.json
+
+# Serial device monitor logs (pio device monitor -f log2file)
+logs/device-monitor-*.log

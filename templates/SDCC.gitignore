@@ -1,0 +1,27 @@
+# SDCC
+# website: https://sdcc.sourceforge.net/
+# docs: https://sdcc.sourceforge.net/doc/sdccman.pdf
+# description: Small Device C Compiler (SDCC) intermediate object files, linker maps, debug symbols, and firmware binaries.
+
+# Assembler and linker intermediate files
+*.lk
+*.lnk
+*.lst
+*.map
+*.mem
+*.rel
+*.rst
+*.sym
+
+# Debug and symbol files
+*.adb
+*.aomf
+*.cdb
+*.noi
+*.omf
+
+# Compiled firmware outputs
+*.elf
+*.hex
+*.ihx
+*.s19

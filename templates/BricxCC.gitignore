@@ -1,0 +1,11 @@
+# BricxCC
+# website: https://bricxcc.sourceforge.net/
+# docs: https://bricxcc.sourceforge.net/nbc/nxcdoc/nxcapi/
+# description: Bricx Command Center IDE compiled NXT executables, symbol tables, and automatic editor backup files.
+
+# Compiled binaries and symbol tables
+*.rxe
+*.sym
+
+# IDE automatic backup files
+*.bak
