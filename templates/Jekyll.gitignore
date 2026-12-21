@@ -1,0 +1,16 @@
+# Jekyll
+# website: https://jekyllrb.com/
+# docs: https://jekyllrb.com/docs/
+# description: Jekyll static site generator build outputs, Sass and Jekyll caches, regeneration metadata, and Bundler vendor directories.
+
+# Build outputs
+_site/
+
+# Caches and incremental regeneration metadata
+.sass-cache/
+.jekyll-cache/
+.jekyll-metadata
+
+# Bundler dependencies
+.bundle/
+vendor/

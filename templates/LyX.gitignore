@@ -1,0 +1,11 @@
+# LyX
+# website: https://www.lyx.org/
+# docs: https://wiki.lyx.org/LyX/Documentation
+# description: LyX document processor backup, autosave, and emergency crash recovery files.
+
+# Backup and autosave files
+*.lyx~
+*.lyx#
+
+# Emergency crash recovery files
+*.lyx.emergency

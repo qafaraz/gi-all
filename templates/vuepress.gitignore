@@ -1,3 +1,11 @@
-docs/.vuepress/dist/
-docs/.vuepress/.temp/
-docs/.vuepress/.cache/
+# VuePress
+# website: https://vuepress.vuejs.org/
+# docs: https://vuepress.vuejs.org/guide/introduction.html
+# description: Vue-powered static site generator build outputs, temporary files, and cache directories.
+
+# Build outputs
+**/.vuepress/dist/
+
+# Temporary files and caches
+**/.vuepress/.temp/
+**/.vuepress/.cache/
