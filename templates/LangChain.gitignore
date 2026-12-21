@@ -1,0 +1,11 @@
+# LangChain
+# website: https://www.langchain.com/
+# docs: https://docs.langchain.com/
+# description: LangChain and LangGraph local API server state and SQLite LLM response cache files.
+
+# LangGraph local dev server state
+.langgraph_api/
+
+# LangChain SQLite LLM response cache
+.langchain.db
+langchain.db
