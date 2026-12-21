@@ -1,0 +1,29 @@
+# Concrete CMS
+# website: https://www.concretecms.org/
+# docs: https://documentation.concretecms.org/
+# description: Concrete CMS (formerly concrete5) PHP content management system files, caches, updates, generated config overrides, and dependencies.
+
+# Dependencies
+/vendor/
+/concrete/vendor/
+
+# Concrete CMS 9+ (Composer layout)
+/public/concrete/
+/public/application/files/
+
+# Concrete CMS 5.7+ (standard layout)
+/application/files/*
+!/application/files/index.html
+/application/config/database.php
+/application/config/generated_overrides/
+/updates/*
+/sitemap.xml
+
+# Server logs and access config
+error_log
+.htaccess
+
+# Legacy concrete5 5.6
+config/site.php
+files/cache/*
+files/tmp/*

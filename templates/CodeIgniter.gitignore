@@ -1,0 +1,41 @@
+# CodeIgniter
+# website: https://codeigniter.com/
+# docs: https://codeigniter.com/user_guide/
+# description: CodeIgniter PHP web framework runtime caches, logs, sessions, uploads, debugbar data, and build outputs.
+
+# Dependencies
+/vendor/
+
+# CodeIgniter 4 writable directories
+/writable/cache/*
+!/writable/cache/index.html
+/writable/logs/*
+!/writable/logs/index.html
+/writable/session/*
+!/writable/session/index.html
+/writable/uploads/*
+!/writable/uploads/index.html
+/writable/debugbar/*
+!/writable/debugbar/index.html
+php_errors.log
+
+# Test coverage and build output
+/build/
+
+# Legacy CodeIgniter 2/3 runtime and local config
+*/config/development
+*/logs/log-*.php
+!*/logs/index.html
+*/cache/*
+!system/cache/*
+!*/cache/index.html
+!*/cache/.htaccess
+application/logs/*
+!application/logs/index.html
+!application/logs/.htaccess
+
+# Legacy CodeIgniter 3 user guide build artifacts
+user_guide_src/build/*
+user_guide_src/cilexer/build/*
+user_guide_src/cilexer/dist/*
+user_guide_src/cilexer/pycilexer.egg-info/*

@@ -1,0 +1,41 @@
+# TYPO3
+# website: https://typo3.org/
+# docs: https://docs.typo3.org/
+# description: TYPO3 CMS runtime caches, logs, user uploads, generated public assets, installation flags, and Composer/classic mode system directories.
+
+# Composer-based TYPO3 (v10+)
+/vendor/
+/var/
+/public/_assets/
+/public/fileadmin/
+/public/typo3
+/public/typo3temp/
+/public/uploads/
+/public/index.php
+/public/typo3conf/autoload/
+
+# Installation and security flags
+/FIRST_INSTALL
+/public/FIRST_INSTALL
+/config/ENABLE_INSTALL_TOOL
+/public/typo3conf/ENABLE_INSTALL_TOOL
+/typo3conf/ENABLE_INSTALL_TOOL
+
+# Classic mode core and symlinks
+/typo3
+/typo3_src
+/typo3_src-*
+/index.php
+
+# Classic mode uploads, caches, and legacy artifacts
+/fileadmin/user_upload/
+/fileadmin/_temp_/
+/fileadmin/_processed_/
+/uploads/
+/typo3temp/
+/typo3conf/autoload/
+/typo3conf/l10n/
+/typo3conf/temp_CACHED*
+/typo3conf/temp_fieldInfo.php
+/typo3conf/deprecation_*.log
+/typo3conf/realurl_autoconf.php
