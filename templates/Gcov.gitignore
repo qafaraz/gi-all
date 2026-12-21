@@ -1,0 +1,13 @@
+# Gcov
+# website: https://gcc.gnu.org/
+# docs: https://gcc.gnu.org/onlinedocs/gcc/Gcov.html
+# description: GNU Compiler Collection (GCC) gcov code coverage notes, runtime profile data, and text/JSON coverage reports.
+
+# Coverage notes and runtime profile data
+*.gcno
+*.gcda
+
+# Coverage reports (text and JSON intermediate format)
+*.gcov
+*.gcov.json
+*.gcov.json.gz

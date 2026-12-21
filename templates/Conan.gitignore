@@ -1,0 +1,28 @@
+# Conan
+# website: https://conan.io
+# docs: https://docs.conan.io/2/
+# description: Conan C/C++ package manager generated toolchain files, virtual environment scripts, and dependency metadata.
+
+# Conan 2 CMakeToolchain and presets
+conan_toolchain.cmake
+conan_toolchain.*.cmake
+CMakeUserPresets.json
+
+# Conan 2 VirtualBuildEnv and VirtualRunEnv scripts
+conanbuild.*
+conanbuildenv-*
+deactivate_conanbuild.*
+deactivate_conanbuildenv-*
+conanrun.*
+conanrunenv-*
+deactivate_conanrun.*
+deactivate_conanrunenv-*
+
+# Legacy Conan 1.x generator outputs and metadata
+conanbuildinfo.*
+conan_paths.*
+conaninfo.txt
+graph_info.json
+activate_run.*
+deactivate_run.*
+environment_run.*.env

@@ -1,0 +1,18 @@
+# Waf
+# website: https://waf.io/
+# docs: https://waf.io/book/
+# description: Waf meta build system unpacked runtime directories, pickle caches, lockfiles, and build outputs.
+
+# Unpacked Waf runtime directories (Unix and Windows)
+.waf-*-*/
+.waf3-*-*/
+waf-*-*/
+waf3-*-*/
+
+# Lockfiles and pickle caches
+.lock-waf_*_build
+.lock-wafbuild
+.wafpickle-*
+
+# Build output directory
+build/
