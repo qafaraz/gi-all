@@ -1,0 +1,47 @@
+# ecu.test
+# website: https://www.tracetronic.com/products/ecu-test/
+# docs: https://docs.tracetronic.com/help/ecu.test/en/
+# description: tracetronic ecu.test workspace dynamic settings, test artifacts, report outputs, and offline testbench files.
+
+# Dynamic workspace settings
+.workspace/ETdrive.xml
+.workspace/favorites.xml
+.workspace/filters.xml
+.workspace/generators.xml
+.workspace/history.xml
+.workspace/parallelExecution.xml
+.workspace/signalviewer.xml
+.workspace/signalViewerHistory.json
+.workspace/signalviewer2layout.xml
+.workspace/testeditor.xml
+.workspace/tooladapter.xml
+.workspace/view.xml
+.workspace/attributeLists.xml
+.workspace/interactiveexecution.xml
+.workspace/protocol.xml
+.workspace/pythonlibrary.xml
+.workspace/traceexplorer.xml
+
+# Custom file formats and test dependencies
+*.arxml
+*.a2l
+*.dbc
+*.hex
+*.s19
+[tT]estdata
+[tT]estdaten
+
+# Test results and report templates
+TestReports
+Templates
+
+# External Python libraries
+PyLibs
+
+# Offline binary artifacts
+Offline-FIUs
+Offline-Models
+Offline-SGBDs
+
+# Temporary backups
+Backup_*

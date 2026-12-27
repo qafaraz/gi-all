@@ -1,0 +1,17 @@
+# Synology
+# website: https://www.synology.com/en-global
+# docs: https://kb.synology.com/en-global
+# description: Synology DSM NAS and Synology Drive metadata directories, extended attribute sidecars, recycle bins, snapshots, and sync working files.
+
+# Synology DSM metadata, temp, and extended attribute streams
+@eaDir/
+@tmp/
+*@SynoEAStream
+*@SynoResource
+
+# Synology Drive local sync working directory
+.SynologyWorkingDirectory/
+
+# Synology shared folder recycle bin and Btrfs snapshots
+\#recycle/
+\#snapshot/
