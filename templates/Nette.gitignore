@@ -1,0 +1,28 @@
+# Nette
+# website: https://nette.org
+# docs: https://doc.nette.org/en/
+# description: PHP web application framework ignoring Composer dependencies, DI/Latte temporary caches, Tracy logs, compiled frontend assets, local NEON configs, and Nette Tester outputs.
+
+# Dependencies
+/vendor/
+
+# Temporary files, DI/Latte cache, and Tracy error logs
+/temp/*
+!/temp/.gitignore
+!/temp/.gitkeep
+/log/*
+!/log/.gitignore
+!/log/.gitkeep
+
+# Local and secret NEON configuration
+local.neon
+*.local.neon
+secrets.neon
+
+# Compiled frontend assets (Vite / @nette/vite-plugin)
+/www/assets/
+
+# Nette Tester dumps and temporary directories
+tests/**/output/
+tests/temp/
+*.actual

@@ -1,0 +1,19 @@
+# FuelPHP
+# website: https://fuelphp.com/
+# docs: https://fuelphp.com/docs/
+# description: FuelPHP framework dynamically generated cache, logs, temporary files, auto-generated crypto keys, and Composer vendor directory.
+
+# Composer dependencies and offline FuelPHP documentation
+/fuel/vendor/
+/docs/
+
+# Auto-generated encryption keys
+/fuel/app/config/crypt.php
+
+# Dynamically generated cache, logs, and temporary files
+/fuel/app/cache/*
+!/fuel/app/cache/.gitkeep
+/fuel/app/logs/*
+!/fuel/app/logs/.gitkeep
+/fuel/app/tmp/*
+!/fuel/app/tmp/.gitkeep

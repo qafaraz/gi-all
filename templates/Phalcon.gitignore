@@ -1,0 +1,19 @@
+# Phalcon
+# website: https://phalcon.io/
+# docs: https://docs.phalcon.io/5.25/introduction/
+# description: Phalcon PHP framework Composer dependencies, Volt and application caches, DevTools state, and local dev configuration.
+
+# Composer dependencies
+/vendor/
+
+# Caches and compiled Volt templates
+/cache/
+/var/cache/
+/var/volt/
+/storage/cache/
+
+# Phalcon DevTools metadata
+/.phalcon/
+
+# Local development configuration
+/config/development/
