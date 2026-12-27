@@ -1,0 +1,12 @@
+# Serverless
+# website: https://www.serverless.com/
+# docs: https://www.serverless.com/framework/docs
+# description: Serverless Framework CLI packaging, CloudFormation templates, local invocation artifacts, and plugin bundler build directories.
+
+# Serverless Framework packaging and build outputs
+.serverless/
+
+# Bundler plugin temporary directories (esbuild, TypeScript, Webpack)
+.build/
+.esbuild/
+.webpack/

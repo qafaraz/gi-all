@@ -1,0 +1,10 @@
+# Pulumi
+# website: https://www.pulumi.com
+# docs: https://www.pulumi.com/docs/
+# description: Infrastructure as Code platform ignoring local filesystem backend state, checkpoints, locks, backups, and temporary CLI files.
+
+# Local filesystem backend state, checkpoints, locks, backups, and CLI cache
+.pulumi/
+
+# CLI temporary permission test files
+.pulumi-write-test-*

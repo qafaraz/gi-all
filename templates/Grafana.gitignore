@@ -1,0 +1,29 @@
+# Grafana
+# website: https://grafana.com/
+# docs: https://grafana.com/docs/grafana/latest/
+# description: Grafana observability platform SQLite database, runtime data, logs, and dynamically installed plugin directories.
+
+# SQLite database and journal files
+grafana.db
+grafana.db-journal
+grafana.db-shm
+grafana.db-wal
+
+# Default runtime data, unified storage, logs, and plugin directories
+data/log/
+data/plugins/
+data/plugins-bundled/
+data/unified-search/
+grafana-kv-data/
+
+# Docker / compose scoped Grafana volume directories
+grafana/data/
+grafana/log/
+grafana/logs/
+grafana/plugins/
+
+# Local configuration overrides (uncomment if containing secrets)
+# conf/custom.ini
+
+# Runtime server logs
+grafana.log*
