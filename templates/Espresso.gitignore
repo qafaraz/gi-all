@@ -1,0 +1,12 @@
+# Espresso
+# website: https://ixian.au/espresso/
+# docs: https://ixian.au/espresso/help/
+# description: Espresso macOS web editor project bundles, workspace storage files, and optional Dynamo/LatteAI state.
+
+# Project bundles and workspace storage
+*.esproj
+EspressoStorage/
+*.espressostorage
+
+# Optional: Espresso 27 Dynamo and LatteAI project folder (uncomment to ignore)
+# \#.Espresso/

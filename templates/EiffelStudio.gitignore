@@ -1,0 +1,7 @@
+# EiffelStudio
+# website: https://www.eiffel.com/eiffelstudio/
+# docs: https://www.eiffel.org/doc/eiffelstudio/
+# description: EiffelStudio IDE compiler-generated EIFGENs build and intermediate C code directories.
+
+# Compiler and build output directory
+EIFGENs/

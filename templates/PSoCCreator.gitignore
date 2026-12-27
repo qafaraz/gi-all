@@ -1,0 +1,27 @@
+# PSoC Creator
+# website: https://www.infineon.com/design-resources/development-tools/sdk/psoc-software/psoc-creator
+# docs: https://www.infineon.com/design-resources/digital-documentation
+# description: Infineon PSoC Creator IDE user-specific workspace settings, generated sources, build directories, and synthesis reports.
+
+# User-specific workspace and project settings
+*.cywrk.*
+*.cyprj.*
+
+# Generated source and temporary code generation
+codegentemp/
+Generated_Source/
+BackupOf*/
+
+# Build and export output directories
+Debug/
+Release/
+Export/
+
+# Generated datasheets, timing reports, and hardware descriptors
+*_datasheet.pdf
+*_timing.html
+*.cycdx
+*.cyfit
+*.rpt
+*.svd
+*.log
