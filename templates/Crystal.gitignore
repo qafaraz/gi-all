@@ -1,0 +1,19 @@
+# Crystal
+# website: https://crystal-lang.org/
+# docs: https://crystal-lang.org/reference/
+# description: Crystal programming language Shards dependencies, compiler cache, build artifacts, debug symbols, and generated documentation.
+
+# Shards dependencies and cache
+/lib/
+/.shards/
+# Uncomment /shard.lock for libraries (keep committed for applications)
+# /shard.lock
+
+# Generated API documentation
+/docs/
+
+# Build outputs, compiler cache, and debug symbols
+/bin/
+.crystal/
+*.dwarf
+*.pdb

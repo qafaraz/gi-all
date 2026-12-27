@@ -1,0 +1,19 @@
+# Quarkus
+# website: https://quarkus.io
+# docs: https://quarkus.io/guides/
+# description: Kubernetes-native Java framework ignoring Maven/Gradle build outputs, Quarkus CLI plugin state, and runtime log files.
+
+# Build outputs (keep src/*/target and src/*/build)
+target/
+!**/src/main/**/target/
+!**/src/test/**/target/
+build/
+**/build/
+!**/src/**/build/
+
+# Quarkus CLI local state and plugin catalogs
+.quarkus/
+
+# Quarkus runtime logs
+quarkus.log
+quarkus.log.*

@@ -1,0 +1,16 @@
+# Supabase
+# website: https://supabase.com
+# docs: https://supabase.com/docs
+# description: Supabase CLI local development state, branch tracking metadata, runtime caches, and generated backups.
+
+# Supabase CLI local state, linked project cache, and branch tracking
+**/supabase/.branches/
+**/supabase/.temp/
+.supabase/
+
+# Supabase CLI config conversion backups
+**/supabase/config.*.bak
+
+# Downloaded production database backups
+db_cluster-*.backup
+db_cluster-*.backup.gz
