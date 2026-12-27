@@ -1,0 +1,19 @@
+# Visual COBOL
+# website: https://community.rocketsoftware.com/rocket-visual-cobol-28
+# docs: https://marketplace.visualstudio.com/items?itemName=RocketSoftware.rocket-cobol
+# description: Rocket Visual COBOL (formerly Micro Focus) enterprise COBOL environment ignoring intermediate bytecode, generated native binaries, animator debug symbols, compiler listings, and Eclipse/VS Code build outputs.
+
+# Compiled intermediate code, generated native code, and libraries
+*.int
+*.gnt
+*.lbr
+
+# Animator debug symbol dictionaries and compiler listings
+*.idy
+*.lst
+
+# Visual COBOL Eclipse and VS Code build or execution outputs
+New_Configuration.bin/
+.cobolBuild
+.cobolCellExecution
+SYSOUT

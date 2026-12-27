@@ -1,0 +1,24 @@
+# PureBasic
+# website: https://www.purebasic.com
+# docs: https://www.purebasic.com/documentation/
+# description: Cross-platform compiled BASIC programming language ignoring IDE per-file configs, project workspace metadata, backup files, and compiled executables.
+
+# PureBasic IDE project and per-file configurations
+*.pb.cfg
+*.pbi.cfg
+*.pbp
+project.cfg
+
+# IDE backup files
+*.pb.bak
+*.pbi.bak
+*.pb~
+*.pbi~
+
+# Compiled executables and shared libraries
+*.exe
+*.dll
+*.dylib
+*.so
+*.app
+*.out

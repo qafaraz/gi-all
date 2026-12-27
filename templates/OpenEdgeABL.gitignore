@@ -1,0 +1,25 @@
+# OpenEdge ABL
+# website: https://www.progress.com/openedge
+# docs: https://docs.progress.com/category/openedge
+# description: Progress OpenEdge ABL enterprise language ignoring compiled r-code, compiler listing/debug outputs, local PDSOE metadata, and PCT build directories.
+
+# Compiled ABL r-code binaries
+*.r
+*.rcode
+**/r-code/
+
+# Compiler cross-reference, listing, and debug outputs
+*.xref
+*.xrf
+*.dbg
+*.lst
+
+# Progress Developer Studio for OpenEdge (PDSOE) local metadata
+.oeide/
+.oeide_properties
+.OpenEdgeProjectProperties
+
+# PCT and build outputs
+.pct/
+**/_pct/
+build/
