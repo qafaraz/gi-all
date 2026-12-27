@@ -1,0 +1,15 @@
+# LilyPond
+# website: https://lilypond.org/
+# docs: https://lilypond.org/manuals.html
+# description: GNU LilyPond music engraving compiled score outputs, MIDI renders, and compilation logs.
+
+# Compiled score outputs
+*.pdf
+*.ps
+
+# Generated MIDI outputs
+*.mid
+*.midi
+
+# Compilation logs
+*.log

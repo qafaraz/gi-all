@@ -1,0 +1,13 @@
+# GameMaker
+# website: https://gamemaker.io/en
+# docs: https://manual.gamemaker.io/monthly/en/
+# description: GameMaker 2D/3D game engine asset browser ordering files, temporary conversion backups, GMRT build outputs, CLI caches, and exported project archives.
+
+# IDE temporary and local workspace files
+*.resource_order
+*.old
+
+# Build outputs, CLI cache, and exported project archives
+/Build/
+.gmcache/
+*.yyz
