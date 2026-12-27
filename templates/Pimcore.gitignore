@@ -1,0 +1,57 @@
+# Pimcore
+# website: https://pimcore.com/en/
+# docs: https://docs.pimcore.com/platform/
+# description: Pimcore PHP platform runtime var directory with DataObject/config exceptions, public DAM assets, local configs, Composer vendor, and legacy Pimcore 4 paths.
+
+# Composer dependencies and build outputs
+/vendor/
+/build/
+/.web-server-pid
+
+# Local Pimcore and environment configuration
+/config/pimcore/constants.php
+/config/pimcore/parameters.yml
+/config/local/*
+!/config/local/.gitkeep
+
+# Runtime var directory (keep DataObject schemas and tracked configs)
+/var/*
+!/var/.gitkeep
+!/var/classes/
+/var/classes/DataObject
+!/var/config
+/var/config/system.yml
+/var/config/maintenance.php
+/var/config/tag-manager.php
+/var/config/reports.php
+
+# Public DAM assets, bundles, and generated sitemaps
+/public/var/
+/public/bundles/
+/public/sitemap*.xml
+
+# Legacy (Pimcore <= 4)
+/pimcore
+/website/var/assets/*
+/website/var/backup/*
+/website/var/cache/*
+/website/var/classes/Object*
+!/website/var/classes/objectbricks
+/website/var/config/system.xml
+/website/var/config/cache.xml
+/website/var/config/robots.txt
+/website/var/config/Geo*
+/website/var/config/object/*
+/website/var/config/portal/*
+/website/var/config/sqlreport/*
+/website/var/email/*
+/website/var/log/*.log
+/website/var/recyclebin/*
+/website/var/search/*
+/website/var/system/*
+/website/var/tmp/*
+/website/var/versions/asset/*
+/website/var/versions/document/*
+/website/var/versions/object/*
+/website/var/user-image/*
+!.dummy

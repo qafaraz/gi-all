@@ -1,0 +1,33 @@
+# baserCMS
+# website: https://basercms.net/
+# docs: https://baserproject.github.io/5/
+# description: baserCMS PHP content management system built on CakePHP, ignoring runtime caches, uploaded media, installer state, plugin asset symlinks, and local configuration files.
+
+# Runtime caches, logs, and local database
+/tmp/*
+/logs/*
+!/logs/.gitkeep
+/db/*
+!/db/.gitkeep
+
+# Local configuration, installer state, and migration locks
+/config/app_local.php
+/config/setting.php
+/config/install.php
+/config/Migrations/schema-dump-default.lock
+/plugins/*/config/Migrations/schema-dump-default.lock
+
+# Uploaded media and generated plugin webroot symlinks
+/webroot/files/*
+!/webroot/files/.gitkeep
+/webroot/baser_core
+/webroot/bc_*
+/webroot/debug_kit
+/webroot/.gitignore
+
+# Composer and plugin dependencies
+/vendor/*
+!/vendor/.gitkeep
+/plugins/*/vendor/
+/composer/*
+!/composer/.gitkeep

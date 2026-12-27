@@ -1,0 +1,23 @@
+# Silverstripe
+# website: https://www.silverstripe.org/
+# docs: https://docs.silverstripe.org/
+# description: Silverstripe PHP CMS framework ignoring runtime caches, exposed vendor resources, GraphQL schemas, uploaded media assets, and Composer dependencies.
+
+# Silverstripe runtime cache and GraphQL generated outputs
+/silverstripe-cache/
+/.graphql-generated/
+/public/_graphql/
+
+# Exposed module static resources (composer vendor-expose)
+/_resources/
+/public/_resources/
+
+# Uploaded CMS assets (Silverstripe 4/5/6 public webroot and legacy SS3 root)
+/public/assets/*
+!/public/assets/.gitignore
+!/public/assets/.htaccess
+!/public/assets/web.config
+/assets/
+
+# Composer dependencies
+/vendor/
