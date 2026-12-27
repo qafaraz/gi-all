@@ -1,0 +1,29 @@
+# Shopware
+# website: https://www.shopware.com/en/
+# docs: https://developer.shopware.com/docs/
+# description: PHP and Symfony based e-commerce platform ignoring runtime var caches, generated public media and theme bundles, extension vendor directories, and installation locks.
+
+# Runtime var files, private files, and locks
+/var/*
+!/var/.htaccess
+/files/*
+!/files/.htaccess
+/install.lock
+
+# Composer authentication and JWT keys
+/auth.json
+/config/jwt/*.pem
+
+# Public generated assets, media, and sitemaps
+/public/bundles/*
+/public/media/*
+/public/theme/*
+/public/thumbnail/*
+/public/sitemap/*
+/public/asset-manifest.json
+
+# Composer and extension vendor directories
+/vendor/
+/custom/plugins/*/vendor/
+/custom/static-plugins/*/vendor/
+/custom/apps/*/vendor/

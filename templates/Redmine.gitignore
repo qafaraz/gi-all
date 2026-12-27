@@ -1,0 +1,47 @@
+# Redmine
+# website: https://www.redmine.org
+# docs: https://www.redmine.org/projects/redmine/wiki/Guide
+# description: Ruby on Rails project management web application ignoring local configuration files, attachments, plugins, themes, logs, temporary files, and SQLite databases.
+
+# Local configuration and secrets
+/config/additional_environment.rb
+/config/configuration.yml
+/config/database.yml
+/config/email.yml
+/config/secrets.yml
+/config/initializers/session_store.rb
+/config/initializers/secret_token.rb
+/Gemfile.local
+
+# Attachments, plugins, themes, and compiled assets
+/files/*
+!/files/delete.me
+/plugins/*
+!/plugins/README
+/themes/*
+!/themes/README
+/public/assets/*
+/public/dispatch.*
+/public/plugin_assets/*
+/vendor/javascript/mermaid.min.js
+
+# Logs and temporary runtime files
+/log/*.log*
+/log/mongrel_debug
+/tmp/*
+!/tmp/test/
+/tmp/test/*
+!/tmp/test/empty
+!/tmp/thumbnails/
+/tmp/thumbnails/*
+!/tmp/thumbnails/empty
+
+# Local SQLite databases and generated schema
+/db/*.db
+/db/*.sqlite3*
+/db/schema.rb
+
+# Mercurial SCM adapter bytecode
+/lib/redmine/scm/adapters/mercurial/__pycache__/*
+/lib/redmine/scm/adapters/mercurial/redminehelper.pyc
+/lib/redmine/scm/adapters/mercurial/redminehelper.pyo
