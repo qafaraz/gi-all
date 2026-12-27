@@ -1,0 +1,17 @@
+# Tizen
+# website: https://www.tizen.org/
+# docs: https://samsungtizenos.com/docs/
+# description: Samsung Tizen OS SDK and Tizen Studio build outputs, signed application packages, and incremental device sync caches.
+
+# Tizen application packages
+*.tpk
+*.wgt
+
+# Tizen Studio / CLI build, staging, and signing directories
+.build/
+.buildResult/
+.sign/
+
+# Tizen SDK incremental build and Remote Device Sync (RDS) deltas
+.rds_delta
+.sdk_delta.info

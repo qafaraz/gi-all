@@ -1,0 +1,7 @@
+# LibreOffice
+# website: https://www.libreoffice.org/
+# docs: https://help.libreoffice.org/
+# description: LibreOffice and OpenOffice temporary document lock files created during active editing.
+
+# Document lock files
+.~lock.*#

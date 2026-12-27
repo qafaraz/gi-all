@@ -1,0 +1,16 @@
+# Zephyr RTOS
+# website: https://www.zephyrproject.org
+# docs: https://docs.zephyrproject.org/latest/
+# description: Open-source real-time operating system ignoring west build outputs, workspace metadata, Twister test reports, and Sphinx documentation builds.
+
+# West workspace metadata
+.west/
+
+# Zephyr build directories (west build / CMake / Sysbuild)
+/build*/
+
+# Twister test runner outputs
+twister-out*
+
+# Generated documentation builds
+/doc/_build*/
