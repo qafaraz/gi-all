@@ -1,0 +1,10 @@
+# IGOR Pro
+# website: https://www.wavemetrics.com/products/igorpro
+# docs: https://docs.wavemetrics.com/
+# description: WaveMetrics IGOR Pro packed and unpacked local experiment files and templates.
+
+# Local experiment files and templates
+*.pxp
+*.pxt
+*.uxp
+*.uxt
