@@ -1,0 +1,39 @@
+# Premake
+# website: https://premake.github.io
+# docs: https://premake.github.io/docs/
+# description: Cross-platform Lua-scripted build configuration generator ignoring generated Makefiles, Ninja files, IDE project/solution files, and compilation databases.
+
+# Generated GNU Makefiles (gmake / gmake2)
+Makefile
+*.make
+
+# Generated Ninja build files
+build.ninja
+*.ninja
+.ninja_deps
+.ninja_log
+
+# Generated Visual Studio solutions and project files
+*.sln
+*.slnx
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.vcproj
+*.vcxitems
+*.vcxitems.filters
+*.csproj
+*.csproj.user
+*.fsproj
+*.fsproj.user
+*.androidproj
+
+# Generated Xcode and CodeLite project files
+*.xcodeproj/
+*.xcworkspace/
+*.workspace
+*.project
+
+# Generated compilation database and intermediate objects
+compile_commands.json
+obj/

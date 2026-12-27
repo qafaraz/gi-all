@@ -1,0 +1,22 @@
+# Doxygen
+# website: https://www.doxygen.nl/
+# docs: https://www.doxygen.nl/manual/
+# description: Doxygen API documentation generator output directories, SQLite3 index database, configuration backups, and temporary runtime files.
+
+# Default generated documentation output directories
+/html/
+/latex/
+/rtf/
+/man/
+/xml/
+/docbook/
+/sqlite3/
+/perlmod/
+
+# SQLite3 documentation database
+doxygen_sqlite3.db
+
+# Configuration backups and temporary runtime files
+Doxyfile.bak
+doxyfile.bak
+doxygen_*.tmp
