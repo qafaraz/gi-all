@@ -1,0 +1,17 @@
+# Quasar
+# website: https://quasar.dev/
+# docs: https://quasar.dev/docs/
+# description: Vue.js based framework for SPA, SSR, PWA, mobile, desktop, and browser extension apps, ignoring Quasar build outputs, temporary compiled configs, and mode artifacts.
+
+# Quasar CLI caches and build outputs
+.quasar/
+/dist/
+/quasar.config.*.temporary.compiled*
+
+# Quasar Cordova generated directories
+/src-cordova/platforms/
+/src-cordova/plugins/
+/src-cordova/www/
+
+# Quasar Capacitor generated web bundle
+/src-capacitor/www/

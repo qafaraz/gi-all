@@ -1,0 +1,20 @@
+# SvelteKit
+# website: https://svelte.dev
+# docs: https://svelte.dev/docs/kit/introduction
+# description: Full-stack Svelte web framework ignoring generated types, build outputs, adapter artifacts, check caches, and Vite timestamp files.
+
+# SvelteKit generated files and typecheck cache
+.svelte-kit/
+.svelte-check/
+
+# Build and adapter outputs
+/build/
+/dist/
+.output/
+.vercel/
+.netlify/
+.cloudflare/
+
+# Vite temporary config timestamp files
+vite.config.js.timestamp-*
+vite.config.ts.timestamp-*

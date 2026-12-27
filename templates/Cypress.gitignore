@@ -1,0 +1,12 @@
+# Cypress
+# website: https://www.cypress.io/
+# docs: https://docs.cypress.io/
+# description: Cypress end-to-end and component testing framework generated run artifacts and local environment overrides.
+
+# Generated test artifacts
+cypress/downloads/
+cypress/screenshots/
+cypress/videos/
+
+# Local environment overrides and secrets
+cypress.env.json

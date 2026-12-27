@@ -1,0 +1,14 @@
+# Electron
+# website: https://www.electronjs.org/
+# docs: https://www.electronjs.org/docs/latest/
+# description: Cross-platform Chromium and Node.js desktop application framework ignoring Electron Forge, electron-builder, and Electron Vite build and packaging outputs.
+
+# Electron Forge packaging and bundler outputs
+out/
+.vite/
+.webpack/
+
+# Electron Builder and Electron Vite distribution outputs
+dist/
+dist-electron/
+release/
