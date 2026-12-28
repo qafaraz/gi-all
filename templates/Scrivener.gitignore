@@ -1,0 +1,25 @@
+# Scrivener
+# website: https://www.literatureandlatte.com/scrivener/overview
+# docs: https://www.literatureandlatte.com/learn-and-support/user-guides
+# description: Scrivener writing project packages ignoring autosave binders, lock files, search indexes, document checksums, QuickLook previews, and local UI state.
+
+# Binder autosaves, backups, and active session lock files
+**/*.scriv/Files/binder.autosave
+**/*.scriv/Files/binder.backup
+**/*.scriv/Files/user.lock
+
+# Generated search indexes and document checksum caches
+**/*.scriv/Files/search.indexes
+**/*.scriv/Files/Docs/docs.checksum
+**/*.scriv/Files/Data/docs.checksum
+
+# Generated macOS QuickLook previews
+**/*.scriv/QuickLook/
+
+# Per-device UI state, window geometry, and recent navigation history
+**/*.scriv/Settings/ui.plist
+**/*.scriv/Settings/ui.ini
+**/*.scriv/Settings/ui-common.xml
+**/*.scriv/Settings/recents.txt
+**/*.scriv/Settings/favorites.xml
+**/*.scriv/Settings/mobile-outline.states
