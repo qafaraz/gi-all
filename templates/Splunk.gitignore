@@ -1,0 +1,14 @@
+# Splunk
+# website: https://www.splunk.com/
+# docs: https://dev.splunk.com/enterprise/docs/developapps/
+# description: Splunk apps and add-ons ignoring local configuration overrides, local metadata permissions, packaged app archives, and UCC build outputs.
+
+# Local configuration overrides and metadata permissions
+local/
+local.meta
+
+# Packaged Splunk application archives
+*.spl
+
+# Splunk UCC (Universal Configuration Console) build output directory
+/output/
