@@ -1,0 +1,37 @@
+# OpenTofu
+# website: https://opentofu.org/
+# docs: https://opentofu.org/docs/
+# description: OpenTofu Infrastructure as Code tool ignoring state lock metadata, JSON variable files, saved plan files, local overrides, crash logs, and CLI configurations.
+
+# Transient state lock info
+.terraform.tfstate.lock.info
+
+# Crash logs
+crash.log
+crash.*.log
+
+# Variable definitions and example exceptions
+*.tfvars.json
+!*.tfvars.example
+!*.tfvars.json.example
+
+# Saved plan files (tofu plan -out=tfplan)
+tfplan
+
+# Local override files
+override.tf
+override.tofu
+override.tf.json
+override.tofu.json
+*_override.tf
+*_override.tofu
+*_override.tf.json
+*_override.tofu.json
+
+# CLI configuration files
+.tofurc
+tofu.rc
+*.tfrc
+*.tfrc.json
+.terraformrc
+terraform.rc
