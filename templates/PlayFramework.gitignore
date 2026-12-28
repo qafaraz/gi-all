@@ -1,0 +1,17 @@
+# Play Framework
+# website: https://www.playframework.com/
+# docs: https://www.playframework.com/documentation/3.0.x/Home
+# description: Play Framework Java and Scala web framework ignoring sbt build outputs, generated sources, runtime logs, temporary caches, and server PID files.
+
+# Build outputs and sbt metadata
+target/
+project/project/
+project/target/
+dist/
+.bsp/
+.cache
+
+# Runtime logs, temporary files, and server process ID
+logs/
+tmp/
+RUNNING_PID
