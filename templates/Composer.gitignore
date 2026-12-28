@@ -1,0 +1,19 @@
+# Composer
+# website: https://getcomposer.org
+# docs: https://getcomposer.org/doc/
+# description: PHP dependency manager ignoring vendor dependencies, Composer PHAR binaries, and local cache directories.
+
+# Composer dependencies, autoloader, and vendor binaries
+/vendor/
+
+# Local Composer PHAR binary
+composer.phar
+
+# Local Composer cache directory (when COMPOSER_CACHE_DIR is set inside the project)
+.composer-cache/
+
+# Composer recommends committing composer.lock for both applications and libraries:
+# https://getcomposer.org/doc/01-basic-usage.md#commit-your-composer-lock-file-to-version-control
+# https://getcomposer.org/doc/02-libraries.md#lock-file
+# Uncomment below only if you explicitly choose not to track a lockfile:
+# composer.lock
