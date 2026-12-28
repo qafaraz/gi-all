@@ -1,0 +1,24 @@
+# GNU Octave
+# website: https://octave.org/
+# docs: https://docs.octave.org/latest/
+# description: GNU Octave scientific computing environment ignoring workspace crash dumps, compiled Oct/MEX binaries, package build artifacts, and session logs.
+
+# Workspace crash dumps, session history, and diary logs
+octave-workspace
+octave-core
+.octave_hist
+diary
+fntests.log
+
+# Compiled Oct-files, MEX binaries, and object files
+*.oct
+*.mex*
+*.o
+
+# Package build artifacts
+src/PKG_ADD
+src/PKG_DEL
+
+# M-file autosave and backup files
+*.asv
+*.m~
