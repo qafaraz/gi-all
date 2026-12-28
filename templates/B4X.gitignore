@@ -1,0 +1,14 @@
+# B4X
+# website: https://www.b4x.com/
+# docs: https://www.b4x.com/learn.html
+# description: B4X (B4A, B4i, B4J, B4R) cross-platform RAD suite build directories, automatic IDE backups, B4i release archives, and project metadata files.
+
+# Compiled build directories (B4A, B4i, B4J, B4R, and B4XPages subprojects)
+**/Objects/
+B4i/Archive.zip
+
+# IDE automatic backup archives
+**/AutoBackups/
+
+# Machine-specific project metadata (*.b4a.meta, *.b4i.meta, *.b4j.meta, *.b4r.meta)
+*.meta
