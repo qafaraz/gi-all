@@ -1,0 +1,12 @@
+# Exercism
+# website: https://exercism.org/
+# docs: https://exercism.org/docs
+# description: Exercism coding practice platform and CLI workspace ignoring downloaded exercise metadata, legacy solution metadata files, and local configlet binaries.
+
+# Downloaded exercise metadata and legacy v2 metadata
+.exercism/
+.solution.json
+
+# Exercism track maintenance CLI (configlet)
+bin/configlet
+bin/configlet.exe
