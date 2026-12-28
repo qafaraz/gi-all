@@ -1,0 +1,19 @@
+# Move
+# website: https://github.com/move-language/move
+# docs: https://move-language.github.io/move/
+# description: Move smart contract language compiled bytecode packages, coverage/trace outputs, ephemeral deployment manifests, and local Aptos CLI credentials.
+
+# Compiled bytecode and build outputs
+build/
+
+# Test coverage and execution traces
+.coverage*
+*.mvcov
+.trace
+traces/
+
+# Ephemeral localnet/devnet package publication manifests (keep Published.toml)
+Pub.*.toml
+
+# Local Aptos CLI workspace credentials and key files
+.aptos/
