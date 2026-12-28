@@ -1,0 +1,27 @@
+# ColdBox
+# website: https://www.coldbox.org/
+# docs: https://coldbox.ortusbooks.com/
+# description: Enterprise HMVC web framework for BoxLang and CFML ignoring CommandBox and BoxLang installed dependencies, deployed servlet engine directories, temporary files, logs, build outputs, and TestBox reports.
+
+# Servlet container and deployed engine runtime
+WEB-INF/
+.engine/
+.cbfs/
+.tmp/
+
+# CommandBox, BoxLang, and Maven dependencies
+/coldbox/
+/testbox/
+/modules/
+/boxlang_modules/
+/lib/coldbox/
+/lib/testbox/
+/lib/modules/
+/lib/java/
+effective-pom.xml
+.effective-pom.xml
+
+# Build outputs, application logs, and TestBox reports
+/build/
+logs/
+tests/results/
