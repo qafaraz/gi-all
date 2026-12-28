@@ -1,0 +1,7 @@
+# Lean
+# website: https://lean-lang.org/
+# docs: https://lean-lang.org/doc/reference/latest/
+# description: Lean programming language and interactive theorem prover ignoring Lake build caches, compiled modules, and downloaded packages.
+
+# Cache and artifacts produced by Lean's Lake build tool
+.lake/
