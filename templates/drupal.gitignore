@@ -1,7 +1,7 @@
 # Drupal
 # website: https://www.drupal.org
-# docs: https://www.drupal.org/docs
-# description: Drupal site configuration, user uploads, temporary caches, and Composer-managed contrib dependencies
+# docs: https://classic.drupal.org/docs
+# description: Drupal site configuration, user uploads, temporary caches, scaffolded core files, and Composer-managed contrib dependencies.
 
 # Sensitive configuration files and local development services
 sites/*/*settings*.php
@@ -52,8 +52,11 @@ profiles/contrib/
 web/profiles/contrib/
 libraries/
 web/libraries/
+drush/contrib/
+drush/Commands/contrib/
 
 # Drupal core scaffold files (drupal/core-composer-scaffold)
+recipes/README.txt
 web/.htaccess
 web/robots.txt
 web/index.php
@@ -65,6 +68,7 @@ web/example.gitignore
 web/INSTALL.txt
 web/LICENSE.txt
 web/README.txt
+web/README.md
 web/modules/README.txt
 web/profiles/README.txt
 web/themes/README.txt
@@ -75,15 +79,10 @@ web/.eslintignore
 web/.eslintrc.json
 web/.csslintrc
 
-# SimpleTest environment and CLI binaries
+# SimpleTest environment and local PHAR binaries
 sites/simpletest/
 web/sites/simpletest/
-drush/contrib/
 composer.phar
 drush.phar
 drupal.phar
 robo.phar
-/drush
-/drupal
-/robo
-/composer
