@@ -1,0 +1,34 @@
+# MoonBit
+# website: https://www.moonbitlang.com/
+# docs: https://docs.moonbitlang.com/en/latest/
+# description: MoonBit programming language ignoring build artifacts, Mooncakes package cache, coverage outputs, JS/Wasm/LLVM targets, and agent state.
+
+# Build system and Mooncakes package cache
+_build/
+.mooncakes/
+
+# Coverage and test artifacts
+moonbit-coverage-*.txt
+_coverage/
+bisect.coverage
+
+# JavaScript target artifacts
+# Uncomment below if generated JavaScript should be ignored:
+# *.js
+*.js.map
+
+# WebAssembly target artifacts
+*.wasm
+*.wat
+
+# LLVM / native backend artifacts
+*.ll
+*.bc
+*.o
+*.s
+*.out
+*.exe
+*.dSYM/
+
+# MoonBit Pilot / Agent runtime state
+.moonagent/
