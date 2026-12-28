@@ -1,0 +1,26 @@
+# JetBrains MPS
+# website: https://www.jetbrains.com/mps/
+# docs: https://www.jetbrains.com/help/mps/mps-user-s-guide.html
+# description: JetBrains Meta Programming System (MPS) language workbench ignoring generated Java/test/doc artifacts, compiler caches, and user workspace files.
+
+# User-specific workspace and local build configuration
+**/.mps/workspace.xml
+**/.mps/product-workspace.xml
+**/.mps/tasks.xml
+**/.mps/dictionaries/
+**/.mps/shelf/
+build.properties
+
+# Generated code, compiled classes, documentation, and caches
+classes_gen/
+source_gen/
+source_gen.caches/
+doc_gen/
+.mps-caches/
+
+# Generated test code, caches, and Ant JUnit outputs
+test_gen/
+test_gen.caches/
+TEST-*.xml
+junit*.properties
+junitvmwatcher*.properties
