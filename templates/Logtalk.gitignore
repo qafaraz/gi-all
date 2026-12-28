@@ -1,0 +1,47 @@
+# Logtalk
+# website: https://logtalk.org/
+# docs: https://logtalk.org/documentation.html
+# description: Logtalk declarative object-oriented logic programming language ignoring compiler scratch directories, backend Prolog bytecode and history files, unit test and coverage reports, doclet logs, XML documentation outputs, and editor integration markers.
+
+# Logtalk compiler scratch directories
+.lgt_tmp/
+lgt_tmp/
+
+# Automated testing and doclet log directories
+logtalk_tester_logs/
+logtalk_doclet_logs/
+
+# Generated XML documentation (lgtdoc)
+xml_docs/
+
+# Unit test, coverage, and Allure reports (lgtunit)
+tap_report.txt
+tap_report.xml
+xunit_report.xml
+ctrf_report.json
+subunit_v1_report.txt
+subunit_v2_report.bin
+coverage_report.xml
+coverage_report.dtd
+coverage_report.xsl
+cobertura.xml
+lcov.info
+sonar.xml
+allure-results/
+allure-report/
+
+# Backend Prolog compiler temporary files and REPL history
+.pl-history
+*.out
+*.xwam
+*.qo
+*.ql
+*.qlf
+*.itf
+*.po
+*.eco
+*.jip
+
+# Logtalk IDE and Jupyter integration temporary files
+.vscode_*
+.logtalk_server_log_*
