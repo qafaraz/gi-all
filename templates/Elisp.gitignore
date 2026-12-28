@@ -1,0 +1,20 @@
+# Emacs Lisp
+# website: https://github.com/emacs-mirror/emacs
+# docs: https://github.com/emacs-mirror/emacs/tree/master/doc/lispref
+# description: Emacs Lisp programming language ignoring byte-compiled and native-compiled artifacts, autoloads, and build/package tool workspaces.
+
+# Byte-compiled and native-compiled Emacs Lisp
+*.elc
+*.eln
+eln-cache/
+
+# Generated package autoloads and distribution builds
+*-autoloads.el
+dist/
+
+# Elisp build, test, and package managers
+.cask/
+.eask/
+.eldev/
+Eldev-local
+.keg/
