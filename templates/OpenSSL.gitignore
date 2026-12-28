@@ -1,0 +1,33 @@
+# OpenSSL
+# website: https://www.openssl.org/
+# docs: https://docs.openssl.org/master/
+# description: OpenSSL TLS and cryptography toolkit ignoring CA directories and state files, serial counters, PRNG random seed files, key databases, OCSP and timestamp requests, and S/MIME artifacts.
+
+# OpenSSL CA directories and state files (CA.pl / openssl ca)
+demoCA/
+newcerts/
+index.txt.old
+index.txt.attr
+index.txt.attr.old
+serial.old
+crlnumber
+crlnumber.old
+*.srl
+*.ca
+
+# PRNG random seed state
+.rnd
+*.rnd
+
+# Key databases and legacy SSLeay data
+*.kdb
+*.ssleay
+
+# OCSP, S/MIME, CMS, and RFC 3161 timestamp artifacts
+*.orq
+*.ors
+*.smime
+*.p7m
+*.p7r
+*.tsq
+*.tsr
