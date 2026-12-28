@@ -1,0 +1,70 @@
+# Xilinx Vivado
+# website: https://www.amd.com/en/products/software/adaptive-socs-and-fpgas/vivado.html
+# docs: https://docs.amd.com/r/en-US/ug892-vivado-design-flows-overview
+# description: AMD/Xilinx Vivado Design Suite project run outputs, generated IP and block design products, simulator artifacts, logs, and hardware binaries.
+
+# Project caches, synthesis/implementation runs, simulations, and generated output directories
+.Xil/
+.jobs/
+*.cache/
+*.data/
+*.gen/
+*.hw/
+*.ip_user_files/
+*.ipdefs/
+*.runs/
+*.sdk/
+*.sim/
+*_synth_*/
+
+# Block Design generated outputs (pre-Vivado 2020.2 inside .srcs/ and handoff/shared directories)
+hw_handoff/
+ipshared/
+**/bd/*/hdl/
+**/bd/*/*.xdc
+**/bd/*/ip/*/*/
+**/bd/*/ip/*/*.xdc
+**/bd/*/ip/*/*.vhd
+**/bd/*/ip/*/*.xml
+**/bd/*/ip/*/*.tcl
+
+# Vivado journals, logs, run status markers, WebTalk telemetry, and crash dumps
+*.jou
+*.log
+*.str
+*.dmp
+.*.rst
+usage_statistics_webtalk.html
+usage_statistics_webtalk.xml
+
+# Synthesis, implementation, and IP generated artifacts
+*.dcp
+*.vds
+*.vdi
+*.pb
+*.debug
+*.rpt
+*.rpx
+*.veo
+*.vho
+*_stub.v
+*_stub.vhdl
+*_funcsim.v
+*_funcsim.vhdl
+*_sim_netlist.v
+*_sim_netlist.vhdl
+
+# Vivado Simulator (xsim) snapshots and waveform databases
+xsim.dir/
+*.wdb
+*.wdf
+
+# Bitstreams, debug probes, and hardware handoff exports
+*.bit
+*.bin
+*.mcs
+*.prm
+*.ltx
+*.hwdef
+*.xsa
+*.hdf
