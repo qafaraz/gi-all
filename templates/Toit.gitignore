@@ -1,0 +1,23 @@
+# Toit
+# website: https://toit.io/
+# docs: https://docs.toit.io/
+# description: Toit programming language ignoring package caches, build outputs, compiled snapshots, firmware envelopes, Artemis pods, Jaguar local state, and generated protobuf files.
+
+# Package manager cache (toit pkg / jag pkg)
+.packages/
+
+# Build output directory
+/build/
+
+# Compiled snapshots, container assets, firmware envelopes, and Artemis pods
+*.snapshot
+*.assets
+*.envelope
+*.envelope.gz
+*.pod
+
+# Legacy Jaguar local workspace state
+.jaguar
+
+# Generated protobuf files (protoc-gen-toit)
+*_pb.toit
