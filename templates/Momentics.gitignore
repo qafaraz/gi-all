@@ -1,0 +1,26 @@
+# QNX Momentics IDE
+# website: https://qnx.software/en/software/technologies/os-and-virtualization/toolchain
+# docs: https://www.qnx.com/developers/docs/8.0/com.qnx.doc.ide.userguide/topic/about.html
+# description: QNX Momentics IDE and legacy BlackBerry 10 build directories, workspace metadata, OS images, and profiling traces.
+
+# IDE workspace and local target configurations
+.metadata/
+.settings/
+*.launch
+
+# Build output directories
+build/
+Debug/
+Release/
+x86/
+arm/
+arm-p/
+
+# QNX System Builder images and BlackBerry packages
+*.ifs
+*.efs
+*.bar
+translations/*.qm
+
+# QNX System Profiler kernel event traces
+*.kev
