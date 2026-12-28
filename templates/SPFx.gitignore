@@ -1,0 +1,31 @@
+# SharePoint Framework (SPFx)
+# website: https://developer.microsoft.com/en-us/sharepoint
+# docs: https://learn.microsoft.com/en-us/sharepoint/dev/spfx/sharepoint-framework-overview
+# description: SharePoint Framework (SPFx) client-side web parts, extensions, and Microsoft 365 customizations ignoring Heft and Gulp build outputs, solution packages, generated typings, test reports, and scaffolding logs.
+
+# Build outputs and webpack bundles
+dist/
+release/
+lib/
+lib-commonjs/
+lib-esm/
+lib-dts/
+
+# Solution packages and temporary staging
+solution/
+*.sppkg
+temp/
+
+# Heft toolchain cache and SPFx CLI scaffold log
+.heft/
+.spfx-scaffold.jsonl
+
+# Test reports and code coverage
+jest-output/
+coverage/
+
+# Auto-generated TypeScript wrappers and typings
+*.resx.ts
+*.resx.d.ts
+*.scss.ts
+*.scss.d.ts
