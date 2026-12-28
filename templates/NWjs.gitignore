@@ -1,0 +1,82 @@
+# NW.js
+# website: https://nwjs.io/
+# docs: https://docs.nwjs.io/
+# description: Cross-platform Chromium and Node.js desktop application runtime ignoring NW.js distribution binaries, nw-builder caches and build outputs, packaged .nw archives, SDK tools, and legacy NaCl artifacts.
+
+# Build outputs, binary caches, and packaged bundles (nw-builder / NW.js)
+cache/
+out/
+dist/
+release/
+webkitbuilds/
+*.nw
+nwjs-v[0-9]*
+nwjs-sdk-v[0-9]*
+nwjs-symbol-v[0-9]*
+nwjs-sdk-symbol-v[0-9]*
+chromedriver-nw-v[0-9]*
+nw-headers-v[0-9]*
+node-v[0-9]*.tar.gz
+
+# NW.js runtime executables and app bundles
+/nw
+nw.exe
+nwjs.app/
+chrome_crashpad_handler
+notification_helper.exe
+
+# NW.js and Chromium shared libraries
+nw.dll
+node.dll
+nw_elf.dll
+libEGL.dll
+libGLESv2.dll
+d3dcompiler_47.dll
+dxcompiler.dll
+dxil.dll
+ffmpeg.dll
+vulkan-1.dll
+vk_swiftshader.dll
+vk_swiftshader_icd.json
+swiftshader/
+lib/libnw.so
+lib/libnode.so
+lib/libffmpeg.so
+lib/libEGL.so
+lib/libGLESv2.so
+lib/libvulkan.so.1
+lib/libvk_swiftshader.so
+lib/vk_swiftshader_icd.json
+libffmpeg.dylib
+
+# V8 snapshots, ICU data, resource packs, and notices
+v8_context_snapshot.bin
+v8_context_snapshot.arm64.bin
+v8_context_snapshot.x86_64.bin
+snapshot_blob.bin
+icudtl.dat
+resources.pak
+nw_100_percent.pak
+nw_200_percent.pak
+locales/*.pak
+/credits.html
+
+# SDK-only developer and testing tools
+nwjc
+nwjc.exe
+chromedriver
+chromedriver.exe
+minidump_stackwalk
+
+# Legacy NW.js (0.12-0.4x) and NaCl runtime files
+node-webkit.app/
+nw.pak
+natives_blob.bin
+pnacl/
+nacl_irt_x86_64.nexe
+nacl_irt_x86_32.nexe
+nacl64.exe
+nacl_helper
+nacl_helper_bootstrap
+payload
+payload.exe
