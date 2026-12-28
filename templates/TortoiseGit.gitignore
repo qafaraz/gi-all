@@ -1,0 +1,16 @@
+# TortoiseGit
+# website: https://tortoisegit.org/
+# docs: https://tortoisegit.org/docs/tortoisegit/
+# description: TortoiseGit Windows Git client ignoring project-level settings, merge conflict staging copies, and TortoiseGitMerge backup files.
+
+# Project-level settings (comment out if shared with the team for bugtraq/language config)
+/.tgitconfig
+
+# Conflict resolution staging files and merge backups
+*.BASE.*
+*.LOCAL.*
+*.REMOTE.*
+*.orig
+
+# TortoiseGitMerge backup of original working copy files
+*.bak
