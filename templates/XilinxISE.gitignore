@@ -1,0 +1,113 @@
+# Xilinx ISE
+# website: https://www.amd.com/en/support/downloads/adaptive-socs-and-fpgas/legacy-ise.html
+# docs: https://docs.amd.com/v/u/en-US/dh350-ise-documentation
+# description: Xilinx ISE Design Suite synthesis, implementation, simulation, CORE Generator, EDK/XPS, and iMPACT build artifacts.
+
+# Project navigator cache, generated directories, and WebTalk telemetry
+*.gise
+*.xmsgs
+*.xwbt
+iseconfig/
+netgen/
+xlnx_auto_*_xdb/
+xst/
+_ngo/
+_xmsgs/
+par_usage_statistics.html
+usage_statistics_webtalk.html
+usage_statistics_webtalk.xml
+webtalk.log
+webtalk_pn.xml
+
+# Synthesis, translation, mapping, and place-and-route intermediates
+*.bld
+*.cmd_log
+*.lso
+*.ncd
+*.ngc
+*.ngd
+*.ngo
+*.ngr
+*.pad
+*.par
+*.pcf
+*.prj
+*.ptwx
+*.stx
+*.syr
+*.tsi
+*.twr
+*.twx
+*.unroutes
+*.xdl
+*.xpi
+*.xst
+*.xrpt
+*_envsettings.html
+*_map.map
+*_map.mrp
+*_map.ngm
+*_pad.csv
+*_pad.txt
+*_summary.html
+*_summary.xml
+*_usage.xml
+
+# Bitstream generation outputs
+*.bgn
+*.bit
+*.drc
+*.ll
+*.msd
+*.msk
+*.rbb
+*.rbd
+*.ut
+
+# CPLD fitter and programming outputs
+*.gyd
+*.jed
+*.mfd
+*.pnx
+*.rpt
+*.vm6
+
+# ISim simulation outputs
+isim/
+isim.log
+fuse.log
+fuseRelaunch.cmd
+*.wdb
+*_isim_*.exe
+
+# CORE Generator temporary and log files
+coregen.log
+xaw2verilog.log
+xaw2vhdl.log
+**/ipcore_dir/tmp/
+**/ipcore_dir/_cg/
+
+# EDK / XPS platform studio logs and workspace
+__xps/
+bitinit.log
+libgen.log
+platgen.log
+simgen.log
+
+# iMPACT programmer logs and command files
+_impact.cmd
+_impact.log
+_impactbatch.log
+impact.xsl
+ise_impact.cmd
+webtalk_impact.xml
+
+# PlanAhead and SmartXplorer run artifacts
+pa.fromHdl.tcl
+pa.fromNetlist.tcl
+pa.fromNcd.tcl
+planAhead.jou
+planAhead.log
+planAhead_run_*/
+smartxplorer.log
+smartxplorer_results/
