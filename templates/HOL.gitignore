@@ -1,0 +1,38 @@
+# HOL
+# website: https://hol-theorem-prover.org/
+# docs: https://hol-theorem-prover.org/docs/latest/
+# description: HOL4 interactive theorem prover ignoring Holmake compiled scripts, generated theories, ML object and interface files, build state directories, and dumped heaps.
+
+# Holmake compiled scripts and generated theory outputs
+*Script
+*Script.exe
+*Theory.sig
+*Theory.sml
+*Theory.dat
+*Theory.html
+!Theory.sig
+!Theory.sml
+
+# Compiled Standard ML objects, parser generators, and cache keys
+*.uo
+*.ui
+*.cachekey
+*.lex.sml
+*.grm.sig
+*.grm.sml
+*.grm-sig.sml
+*.grm.desc
+
+# Holmake state directories, build logs, and legacy auxiliary directories
+.hol/
+.holobjs/
+.hollogs/
+.HOLMK/
+
+# Dumped heaps, kernel proof traces, and TacticToe artifacts
+*.dumpedheap
+local-hol-heap
+*.tr
+*.tr.gz
+*Script_ttt.sml
+*.tttsave
