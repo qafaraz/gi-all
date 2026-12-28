@@ -1,0 +1,18 @@
+# Cursor
+# website: https://cursor.com/
+# docs: https://docs.grok.com/build
+# description: Cursor AI code editor local ignore files, runtime debug session logs, and optional workspace configuration exclusions.
+
+# Local AI context and codebase indexing ignore files
+.cursorignore
+.cursorindexingignore
+
+# Runtime Debug Mode logs
+.cursor/debug.log
+.cursor/debug-*.log
+
+# Optional: uncomment if these configurations are kept local-only instead of shared
+# .cursorrules
+# .cursor/mcp.json
+# .cursor/plans/
+# .cursor/
