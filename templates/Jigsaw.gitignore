@@ -1,0 +1,14 @@
+# Jigsaw
+# website: https://jigsaw.tighten.com/
+# docs: https://jigsaw.tighten.com/docs/installation/
+# description: Tighten Jigsaw PHP static site generator build outputs, Blade caches, and compiled Vite/Mix assets.
+
+# Generated static site output directories (local, staging, production)
+/build_*/
+
+# Jigsaw Blade compilation cache
+/cache/
+
+# Compiled Vite and Laravel Mix asset bundles
+/source/assets/build/
+hot
