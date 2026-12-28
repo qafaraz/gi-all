@@ -1,0 +1,17 @@
+# Beef
+# website: https://www.beeflang.org/
+# docs: https://www.beeflang.org/docs/
+# description: Beef programming language build directories, IDE crash-recovery snapshots, and user-specific workspace state.
+
+# Build outputs and compiler cache
+build/
+
+# IDE crash recovery snapshots and index
+recovery/
+
+# User-specific workspace configuration
+BeefSpace_User.toml
+BeefUser.toml
+
+# Package manager lockfile (commit for reproducible builds; uncomment only if ignoring remote version locks)
+# BeefSpace_Lock.toml
