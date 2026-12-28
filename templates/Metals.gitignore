@@ -1,0 +1,18 @@
+# Metals
+# website: https://scalameta.org/metals/
+# docs: https://scalameta.org/metals/docs/
+# description: Scalameta Metals Scala language server workspace data, Bloop and BSP build server configs, Scala CLI builds, Ammonite caches, and generated sbt plugins.
+
+# Metals language server workspace state, logs, and indexes
+.metals/
+
+# Build server configurations and compilation artifacts (Bloop & BSP)
+.bloop/
+.bsp/
+
+# Scala CLI and Ammonite script/REPL build caches
+.scala-build/
+.ammonite/
+
+# Auto-generated sbt Bloop integration plugin (including project/metals.sbt)
+metals.sbt
