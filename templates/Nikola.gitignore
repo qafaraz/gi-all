@@ -1,0 +1,21 @@
+# Nikola
+# website: https://getnikola.com/
+# docs: https://getnikola.com/documentation.html
+# description: Python-based static site and blog generator ignoring rendered output, build caches, doit task databases, and runtime state.
+
+# Rendered site output and build caches
+output/
+cache/
+
+# Doit incremental build database
+.doit.db
+.doit.db.*
+.doit.db-*
+
+# Runtime deployment state and detached server PID
+state_data.json
+nikolaserve.pid
+
+# Python bytecode generated from conf.py and local plugins
+__pycache__/
+*.py[cod]
