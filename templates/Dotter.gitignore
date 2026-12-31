@@ -1,0 +1,11 @@
+# Dotter
+# website: https://github.com/SuperCuber/dotter
+# docs: https://github.com/SuperCuber/dotter/wiki
+# description: Dotter dotfile manager and templater ignoring machine-local configuration overrides and rendered template caches.
+
+# Machine-specific local configuration overrides
+.dotter/local.toml
+
+# Rendered template cache directory and state file
+.dotter/cache/
+.dotter/cache.toml
