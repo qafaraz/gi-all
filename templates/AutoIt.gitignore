@@ -1,0 +1,16 @@
+# AutoIt
+# website: https://www.autoitscript.com/site/autoit/
+# docs: https://www.autoitscript.com/autoit3/docs/
+# description: AutoIt v3 Windows automation scripting language ignoring compiled executables, tokenized .a3x scripts, Tidy backups, and Au3Stripper build artifacts.
+
+# Compiled scripts (Aut2Exe / AutoIt3Wrapper)
+*.exe
+*.a3x
+
+# Tidy auto-generated backups
+[Bb]ack[Uu]p/
+
+# Au3Stripper merged, stripped, and debug outputs
+*_[Ss]tripped.au3
+Au3Stripper-Iteration-*.au3
+Au3Stripper*.[Ll]og
