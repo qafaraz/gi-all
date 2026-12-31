@@ -1,0 +1,16 @@
+# Phoenix
+# website: https://www.phoenixframework.org/
+# docs: https://phoenix.hexdocs.pm/overview.html
+# description: Phoenix web framework for Elixir ignoring compiled static assets, digest cache manifests, temporary files, and legacy secret configs.
+
+# Compiled static assets (esbuild and Tailwind CSS)
+priv/static/assets/
+
+# Digested asset cache manifest (mix phx.digest)
+priv/static/cache_manifest.json
+
+# Temporary files
+/tmp/
+
+# Legacy Phoenix secret configurations
+/config/*.secret.exs
