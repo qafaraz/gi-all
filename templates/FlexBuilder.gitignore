@@ -1,0 +1,32 @@
+# Adobe Flex Builder
+# website: https://www.adobe.com/
+# docs: https://flex.apache.org/doc/flex/using/index.html
+# description: Adobe Flex Builder and Flash Builder Eclipse-based IDE build outputs, workspace metadata, exported project archives, and generated FlexUnit runners.
+
+# Build and release output directories
+bin/
+bin-debug/
+bin-release/
+bin-release-temp/
+
+# Flash Builder exported project and library archives
+*.fxp
+*.fxpl
+
+# Eclipse and Flash Builder workspace metadata
+.metadata/
+.settings/
+.externalToolBuilders/
+*.launch
+
+# Auto-generated FlexUnit test runner and ASDoc outputs
+FlexUnitApplication.mxml
+FlexUnitApplication.swf
+FlexUnitCompilerApplication.mxml
+FlexUnitCompilerApplication.swf
+asdoc-output/
+
+# Compiler reports and Flash Player debug log
+link-report.xml
+size-report.xml
+flashlog.txt
