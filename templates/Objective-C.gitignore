@@ -1,0 +1,21 @@
+# Objective-C
+# website: https://developer.apple.com/documentation/objectivec
+# docs: https://developer.apple.com/library/archive/documentation/Cocoa/Conceptual/ProgrammingWithObjectiveC/Introduction/Introduction.html
+# description: Objective-C header maps, iOS app packages, debug symbol bundles, and Apple dependency manager outputs for CocoaPods and Carthage.
+
+# Header maps (Obj-C/Swift specific)
+*.hmap
+
+# App packaging and debug symbol bundles
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Carthage
+Carthage/Build/
+# Uncomment to avoid checking in source code from Carthage dependencies:
+# Carthage/Checkouts
+
+# CocoaPods (CocoaPods recommends committing Pods/; uncomment only if ignoring dependencies and generated workspace)
+# Pods/
+# *.xcworkspace
