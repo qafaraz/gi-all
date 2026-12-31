@@ -1,0 +1,27 @@
+# Go Allow List
+# website: https://go.dev
+# docs: https://go.dev/doc/modules/layout
+# description: Go programming language allowlist template ignoring all files by default except Go sources, module manifests, and core project docs.
+
+# WARNING: Allowlist mode ignores everything (*) except explicitly allowed rules.
+# Do not combine this template with standard deny-list templates (e.g. Docker, Node, Go).
+*
+
+# Git configuration and core documentation
+!/.gitignore
+!README.md
+!LICENSE
+
+# Go module manifests and source files
+!go.mod
+!go.sum
+!*.go
+
+# Optional: Go assembly, build scripts, or multi-module workspace
+# !*.s
+# !Makefile
+# !go.work
+# !go.work.sum
+
+# Allow directory traversal so tracked files in subdirectories are visible
+!*/
