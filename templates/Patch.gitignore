@@ -1,0 +1,11 @@
+# Patch
+# website: https://en.wikipedia.org/wiki/Patch_(Unix)
+# docs: https://man7.org/linux/man-pages/man1/patch.1.html
+# description: GNU and POSIX patch utility ignoring original backup copies, numbered backup revisions, and rejected patch hunk files.
+
+# Backup copies of original files before patching
+*.orig
+*.~[0-9]*~
+
+# Rejected patch hunks
+*.rej
