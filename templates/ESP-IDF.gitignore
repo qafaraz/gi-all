@@ -1,0 +1,21 @@
+# ESP-IDF
+# website: https://www.espressif.com/en/products/sdks/esp-idf
+# docs: https://docs.espressif.com/projects/esp-idf/en/stable/esp32/
+# description: Espressif ESP-IDF embedded development framework ignoring build directories, sdkconfig outputs, IDF Component Manager downloads, and test logs.
+
+# Build output directories
+build/
+build_*_*/
+
+# Local project configuration and backup (commit sdkconfig.defaults instead)
+sdkconfig
+sdkconfig.old
+
+# IDF Component Manager downloaded dependencies
+managed_components/
+# Espressif recommends committing dependencies.lock for reproducible builds; uncomment only if ignoring lockfiles:
+# dependencies.lock
+
+# ESP-IDF target test runner logs (pytest-embedded)
+pytest-embedded/
+pytest_embedded_log/
