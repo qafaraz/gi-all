@@ -1,0 +1,57 @@
+# Keil µVision
+# website: https://www.keil.com/
+# docs: https://support.arm.com/documentation/101407/latest/
+# description: Arm Keil uVision IDE and MDK build directories, intermediate compiler/linker artifacts, firmware outputs, user screen layouts, and debug logs.
+
+# User-specific screen layouts and backups
+*.uvguix.*
+*.uvgui.*
+*.uvgui
+*.b[0-2][0-9]
+*.b3[0-1]
+*.bak
+
+# Default build and listing output directories
+Objects/
+Listings/
+
+# Compiler, assembler, and linker intermediate artifacts
+*.o
+*.obj
+*.d
+*.dep
+*.crf
+*.i
+*.iex
+*.lnp
+*.sbr
+*.fed
+*.orc
+*.tra
+*.plg
+*.__i
+*._ia
+*._ii
+
+# Listing, memory map, and build log outputs
+*.cod
+*.lst
+*.m51
+*.m66
+*.map
+*.build_log.htm
+
+# Compiled firmware and executable binaries
+*.axf
+*.elf
+*.bin
+*.hex
+*.h86
+
+# Debugger session logs
+JLinkLog.txt
+
+# Optional: uncomment if local debugger/target options and DebugConfig are not shared with the team
+# *.uvopt
+# *.uvoptx
+# DebugConfig/
