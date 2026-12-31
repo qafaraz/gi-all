@@ -1,0 +1,15 @@
+# Oh My OpenAgent
+# website: https://omo.dev/
+# docs: https://omo.dev/docs
+# description: Oh My OpenAgent (OmO) AI coding agent ignoring ephemeral workspace state, plans, drafts, notepads, and QA evidence while keeping shared rules and project config.
+
+# OmO workspace and runtime state (keep shared rules, teams, and project config)
+.omo/*
+!.omo/rules/
+!.omo/teams/
+!.omo/omo.json
+!.omo/omo.jsonc
+
+# Legacy Oh My OpenCode (Sisyphus) workspace state
+.sisyphus/*
+!.sisyphus/rules/
