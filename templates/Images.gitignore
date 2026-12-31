@@ -1,0 +1,73 @@
+# Images
+# website: https://en.wikipedia.org/wiki/Image_file_format
+# docs: https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Formats/Image_types
+# description: Common raster, modern web and HDR, camera RAW, icon, and vector image file formats excluded from version control.
+
+# JPEG
+*.jpg
+*.jpeg
+*.jpe
+*.jif
+*.jfif
+*.jfi
+*.pjpeg
+*.pjp
+
+# JPEG 2000, JPEG XR, and JPEG XL
+*.jp2
+*.j2k
+*.jpf
+*.jpx
+*.jpm
+*.mj2
+*.jxr
+*.hdp
+*.wdp
+*.jxl
+
+# Modern web and mobile image containers (WebP, AVIF, HEIF/HEIC)
+*.webp
+*.avif
+*.heif
+*.heifs
+*.heic
+*.heics
+*.hif
+*.hifs
+
+# PNG, APNG, MNG, and GIF
+*.png
+*.apng
+*.mng
+*.gif
+
+# TIFF, BMP, XBM, and Icons
+*.tif
+*.tiff
+*.bmp
+*.dib
+*.xbm
+*.ico
+*.cur
+
+# HDR raster formats (OpenEXR and Radiance HDR)
+*.exr
+*.hdr
+
+# Camera RAW formats
+*.raw
+*.dng
+*.cr2
+*.cr3
+*.nef
+*.nrw
+*.arw
+*.orf
+*.rw2
+*.raf
+*.pef
+*.srw
+
+# Scalable Vector Graphics
+*.svg
+*.svgz
