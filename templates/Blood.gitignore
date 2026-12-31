@@ -1,0 +1,27 @@
+# Blood
+# website: https://blood-lang.org
+# docs: https://github.com/anomalyco/blood/blob/dev/docs/guide/README.md
+# description: Blood programming language ignoring local build stores, compiled executables, native object libraries, and debug symbols.
+
+# Local build directory and compiler store
+.blood/
+.blood-db/
+
+# Compiled executables
+*.exe
+# On macOS and Linux, uncomment and replace my_app with the executable name:
+# /my_app
+
+# Object files and libraries
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dylib
+*.dll
+*.exp
+
+# Debug symbols
+*.pdb
+*.dSYM/
