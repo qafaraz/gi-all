@@ -11,6 +11,7 @@ CMakeScripts/
 Makefile
 cmake_install.cmake
 install_manifest.txt
+install_manifest_*.txt
 compile_commands.json
 
 # User presets and IDE configuration
