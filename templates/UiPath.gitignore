@@ -1,0 +1,18 @@
+# UiPath
+# website: https://www.uipath.com/product/studio
+# docs: https://docs.uipath.com/studio/standalone/latest/user-guide/introduction
+# description: UiPath Studio RPA development platform ignoring local workspace caches, generated metadata folders, runtime settings, and execution logs.
+
+# Local project cache and package documentation copies (excluded by Studio Git Init)
+**/.local/
+
+# Studio-generated folders that frequently mutate on open (comment out any folder shared with your team)
+**/.settings/
+**/.objects/
+**/.tmh/
+
+# Execution logs
+**/*.log
+
+# Informative UI automation screenshots (optional — uncomment if not shared or to avoid sensitive captures)
+# **/.screenshots/
