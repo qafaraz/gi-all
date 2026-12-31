@@ -1,0 +1,15 @@
+# TextMate
+# website: https://github.com/textmate/textmate
+# docs: https://github.com/textmate/textmate/wiki
+# description: TextMate macOS code editor ignoring legacy TextMate 1.x project files, CTags symbol indexes and history, and optional local directory properties.
+
+# Legacy TextMate 1.x project files
+*.tmproj
+*.tmproject
+
+# CTags bundle symbol index and navigation history
+tmtags
+tmtagsHistory
+
+# Optional: uncomment if .tm_properties is kept local-only instead of shared with your team
+# .tm_properties
