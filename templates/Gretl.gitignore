@@ -1,0 +1,18 @@
+# Gretl
+# website: https://gretl.sourceforge.net/
+# docs: https://gretl.sourceforge.net/gretl-help/gretl-guide.pdf
+# description: Gretl econometrics and time-series analysis package ignoring session command logs, string mapping tables, temporary Gnuplot and foreign-script artifacts, and local runtime configs.
+
+# Auto-generated session command log and string mapping table
+session.inp
+string_table.txt
+
+# Temporary Gnuplot scripts and foreign-language execution artifacts
+gpttmp*.plt
+gpttmp.*
+gretltmp.*
+gretltmp-*
+
+# Temporary session workspace directories and local RC configuration
+.gretl-*/
+.gretl2rc
