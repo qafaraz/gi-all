@@ -1,0 +1,26 @@
+# NASA SpecsIntact
+# website: https://www.wbdg.org/ffc/dod/specsintact
+# docs: https://www.wbdg.org/ffc/dod/specsintact/specsintact-web-based-help
+# description: NASA and DoD SpecsIntact specification editing and QA system ignoring section locks, verification reports, print caches, index tables, and logs.
+
+# Section editor lock files
+*.se$
+
+# Auto-generated QA and verification reports
+*.[Rr][Pp][Tt]
+ADDRVER.*
+BRKTVER.*
+DUPEREF.*
+REFVER.*
+SECTVER.*
+SUBMVER.*
+TTLDIFFS.*
+
+# Auto-generated index tables, print caches, and legacy job outlines
+PULL.TBL
+pulltbl.bck
+JOB.OTL.OLD
+prntdata/
+
+# Tagfix and processing log files
+*.log
