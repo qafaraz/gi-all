@@ -8,7 +8,6 @@ luac.out
 *.luac
 
 # Luarocks build and package files
-*.src.rock
 *.rock
 *.zip
 *.tar.gz
