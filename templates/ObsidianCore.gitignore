@@ -1,0 +1,15 @@
+# Obsidian Core
+# website: https://obsidian.md
+# docs: https://obsidian.md/help/configuration-folder
+# description: Obsidian knowledge base core configuration profile ignoring workspace UI state, vault caches, local trash, and all community plugins.
+
+# Application workspace and UI state (prevents device merge conflicts)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+
+# Internal vault cache and local trash directory
+.obsidian/cache/
+.trash/
+
+# Community plugins (excludes all plugin code and plugin data.json files)
+.obsidian/plugins/**/*

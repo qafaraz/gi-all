@@ -1,0 +1,10 @@
+# Obsidian Notes Only
+# website: https://obsidian.md
+# docs: https://obsidian.md/help/data-storage
+# description: Obsidian knowledge base notes-only profile ignoring the entire .obsidian configuration folder and local trash while tracking only notes and attachments.
+
+# All Obsidian configuration, plugins, and workspace runtime state
+.obsidian/**/*
+
+# Local trash directory (deleted notes)
+.trash/
