@@ -1,0 +1,66 @@
+# MetaTrader 5
+# website: https://www.metatrader5.com/en
+# docs: https://www.mql5.com/en/docs
+# description: MetaTrader 5 trading platform and MQL5 development environment ignoring compiled binaries, logs, Strategy Tester caches, history databases, runtime state, and MetaEditor backups.
+
+# Compiled MQL5 and MQL4 executables
+*.ex5
+*.ex4
+
+# Platform, MetaEditor, and Strategy Tester logs
+*.log
+*.slog
+*.jrn
+crash.log.*
+Logs/Crash/
+MQL5/Logs/
+
+# Strategy Tester caches and historical market data
+*.opt
+*.tst
+*.hcc
+*.hc
+*.fxt
+*.hst
+ticks.dat
+Tester/cache/
+Tester/Cache/
+Tester/logs/
+Tester/Agent-*/
+Tester/Manager/
+Bases/*/History/
+
+# Terminal and MetaEditor runtime state and local configuration
+experts.dat
+Config/accounts.dat
+Config/servers.dat
+Config/common.ini
+Config/metaeditor.ini
+Config/terminal.ini
+Bases/*/hotkeys.ini
+Bases/*/Mail/
+Bases/*/News/
+Bases/*/Symbols/
+Bases/*/Trades/
+Bases/*/*.dat
+
+# Auto-generated tester presets and deleted chart state
+**/Profiles/Tester/*.set
+**/Profiles/Deleted/
+
+# MetaEditor temporary and backup files
+*.~*
+*.bak
+*.mq4.bak
+*.mq5.bak
+*.mqh.bak
+
+# Optional: uncomment if these files are local-only rather than shared in your repo
+# *.set
+# *.tpl
+# *.chr
+# *.dll
+# *.csv
+# *.ini
+# *.mqproj
+# MQL5/Files/
