@@ -1,0 +1,13 @@
+# jEnv
+# website: https://www.jenv.be/
+# docs: https://github.com/jenv/jenv/blob/master/README.md
+# description: Java environment manager ignoring local JDK version selection and JVM options files.
+
+# Local Java version configuration (jenv local)
+.java-version
+
+# Local JVM options configuration (jenv local-options)
+.java-options
+
+# Legacy local Java version configuration (previous versions of jEnv)
+.jenv-version
