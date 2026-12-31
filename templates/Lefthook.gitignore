@@ -1,0 +1,24 @@
+# Lefthook
+# website: https://lefthook.dev/
+# docs: https://lefthook.dev/configuration/
+# description: Lefthook Git hooks manager ignoring local configuration overrides and local hook script directories.
+
+# Local configuration overrides
+/.lefthook-local.json
+/.lefthook-local.jsonc
+/.lefthook-local.toml
+/.lefthook-local.yaml
+/.lefthook-local.yml
+/lefthook-local.json
+/lefthook-local.jsonc
+/lefthook-local.toml
+/lefthook-local.yaml
+/lefthook-local.yml
+/.config/lefthook-local.json
+/.config/lefthook-local.jsonc
+/.config/lefthook-local.toml
+/.config/lefthook-local.yaml
+/.config/lefthook-local.yml
+
+# Local hook script directory
+/.lefthook-local/
