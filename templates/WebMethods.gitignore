@@ -1,0 +1,62 @@
+# IBM webMethods
+# website: https://www.ibm.com/products/webmethods-integration
+# docs: https://www.ibm.com/docs/en/webmethods-integration
+# description: IBM webMethods Integration Server and Microservices Runtime data stores, logs, audit data, configuration backups, and system packages.
+
+# Integration Server & Microservices Runtime data stores and repositories
+**/IntegrationServer/datastore/
+**/IntegrationServer/instances/*/datastore/
+**/IntegrationServer/db/
+**/IntegrationServer/instances/*/db/
+**/IntegrationServer/DocumentStore/
+**/IntegrationServer/instances/*/DocumentStore/
+**/IntegrationServer/WmRepository4/
+**/IntegrationServer/instances/*/WmRepository4/
+**/IntegrationServer/XAStore/
+**/IntegrationServer/instances/*/XAStore/
+
+# Server logs, audit stores, and configuration backups
+**/IntegrationServer/logs/
+**/IntegrationServer/instances/*/logs/
+**/IntegrationServer/audit/
+**/IntegrationServer/instances/*/audit/
+**/IntegrationServer/config/backup/
+**/IntegrationServer/instances/*/config/backup/
+**/IntegrationServer/config/txnPassStore.dat
+**/IntegrationServer/instances/*/config/txnPassStore.dat
+**/IntegrationServer/config/txDataStore.dat
+**/IntegrationServer/instances/*/config/txDataStore.dat
+
+# Replication staging, FTP root, web cache, and runtime directories
+**/IntegrationServer/replicate/
+**/IntegrationServer/instances/*/replicate/
+**/IntegrationServer/userFtpRoot/
+**/IntegrationServer/instances/*/userFtpRoot/
+**/IntegrationServer/lib/
+**/IntegrationServer/instances/*/lib/
+**/IntegrationServer/sdk/
+**/IntegrationServer/instances/*/sdk/
+**/IntegrationServer/support/
+**/IntegrationServer/instances/*/support/
+**/IntegrationServer/update/
+**/IntegrationServer/instances/*/update/
+**/IntegrationServer/updates/
+**/IntegrationServer/instances/*/updates/
+**/IntegrationServer/web/
+**/IntegrationServer/instances/*/web/
+
+# Pre-installed IBM / Software AG system and adapter packages
+**/IntegrationServer/packages/Wm*/
+**/IntegrationServer/instances/*/packages/Wm*/
+
+# Runtime profile logs and Tanuki Java Service Wrapper lock files
+**/profiles/IS_*/logs/
+**/profiles/IS_*/bin/.lock
+**/profiles/IS_*/bin/wrapper.anchor
+
+# Package and Flow service automatic backups
+**/manifest.bak
+**/flow.xml.bak
+
+# Compiled Java service classes (uncomment if built via Asset Build Environment / CI)
+#**/code/classes/
